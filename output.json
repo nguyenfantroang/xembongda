@@ -11,371 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-21dfaafbc3",
-          "name": "Inter Milan vs Genoa | 02:45 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-21dfaafbc3",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-21dfaafbc3",
-                  "name": "Inter Milan vs Genoa",
-                  "streams": [
-                    {
-                      "id": "st-21dfaafbc3",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-54cecbb5c5",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842338_hd/1795842338_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Seria A",
-            "team_a": "Inter Milan",
-            "team_b": "Genoa",
-            "logo_a": "https://images.keovip88.net/images/teams/inter-milan.png",
-            "logo_b": "https://images.keovip88.net/images/teams/genoa.png",
-            "time": "02:45:00",
-            "date": "29/11",
-            "blv": "Bee",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b00df4124d46db87041cc4b_c70ba4db_20261129.png?v=c70ba4db",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-8c67171d6f",
-          "name": "Le Mans vs Lille OSC | 02:45 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8c67171d6f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-8c67171d6f",
-                  "name": "Le Mans vs Lille OSC",
-                  "streams": [
-                    {
-                      "id": "st-8c67171d6f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4dcb933514",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842360_hd/1795842360_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ligue 1",
-            "team_a": "Le Mans",
-            "team_b": "Lille OSC",
-            "logo_a": "https://images.keovip88.net/images/teams/le-mans.png",
-            "logo_b": "https://images.keovip88.net/images/teams/lille.png",
-            "time": "02:45:00",
-            "date": "29/11",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b00df4124d46db87041cc89_fc4a02ad_20261129.png?v=fc4a02ad",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-ee5c95b933",
-          "name": "Paris Saint Germain vs Lorient | 02:45 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ee5c95b933",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ee5c95b933",
-                  "name": "Paris Saint Germain vs Lorient",
-                  "streams": [
-                    {
-                      "id": "st-ee5c95b933",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bdeb4b1a5a",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842382_hd/1795842382_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ligue 1",
-            "team_a": "Paris Saint Germain",
-            "team_b": "Lorient",
-            "logo_a": "https://images.keovip88.net/images/teams/paris-saint-germain-psg.png",
-            "logo_b": "https://images.keovip88.net/images/teams/lorient.png",
-            "time": "02:45:00",
-            "date": "29/11",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b00df4124d46db87041ccc4_25412762_20261129.png?v=25412762",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7d73578f05",
-          "name": "Real Madrid vs Alaves | 03:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7d73578f05",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7d73578f05",
-                  "name": "Real Madrid vs Alaves",
-                  "streams": [
-                    {
-                      "id": "st-7d73578f05",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d76ab1738d",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842397_hd/1795842397_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Real Madrid",
-            "team_b": "Alaves",
-            "logo_a": "https://images.keovip88.net/images/teams/real-madrid.png",
-            "logo_b": "https://images.keovip88.net/images/teams/alaves.png",
-            "time": "03:00:00",
-            "date": "29/11",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6ab1e5bce5e6975d550f0760_c936c485_20261129.png?v=c936c485",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-10c007a785",
-          "name": "Botafogo (RJ) vs Bahia(BA) | 07:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-10c007a785",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-10c007a785",
-                  "name": "Botafogo (RJ) vs Bahia(BA)",
-                  "streams": [
-                    {
-                      "id": "st-10c007a785",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-df8e4c113c",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795878935_hd/1795878935_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Brazil",
-            "team_a": "Botafogo (RJ)",
-            "team_b": "Bahia(BA)",
-            "logo_a": "https://images.keovip88.net/images/teams/botafogo-rj.png",
-            "logo_b": "https://images.keovip88.net/images/teams/bahia.png",
-            "time": "07:00:00",
-            "date": "29/11",
-            "blv": "Hấu",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b00df4124d46db87041cff6_e292eb4b_20261129.png?v=e292eb4b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-3e7be8f002",
           "name": "Nữ Nhật Bản vs Nữ Brazil | 11:55 29/11",
@@ -2442,160 +2082,232 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-b37bef1c38",
+          "name": "Corinthians Paulista (SP) vs Gremio (RS) | 04:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b37bef1c38",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-b37bef1c38",
+                  "name": "Corinthians Paulista (SP) vs Gremio (RS)",
+                  "streams": [
+                    {
+                      "id": "st-b37bef1c38",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-8ce43fd4da",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842826_hd/1795842826_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Brazil",
+            "team_a": "Corinthians Paulista (SP)",
+            "team_b": "Gremio (RS)",
+            "logo_a": "https://images.keovip88.net/images/teams/corinthians-paulista-sp.png",
+            "logo_b": "https://images.keovip88.net/images/teams/gremio-rs.png",
+            "time": "04:30:00",
+            "date": "30/11",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b0230bc24d46db8704ba6bb_bf4d99a8_20261129.png?v=bf4d99a8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-4d18980f68",
+          "name": "Internacional (RS) vs Bragantino SP | 04:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4d18980f68",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4d18980f68",
+                  "name": "Internacional (RS) vs Bragantino SP",
+                  "streams": [
+                    {
+                      "id": "st-4d18980f68",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c1b9899172",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842847_hd/1795842847_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Brazil",
+            "team_a": "Internacional (RS)",
+            "team_b": "Bragantino SP",
+            "logo_a": "https://images.keovip88.net/images/teams/internacional-rs.png",
+            "logo_b": "https://images.keovip88.net/images/teams/bragantino.png",
+            "time": "04:30:00",
+            "date": "30/11",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b0230bc24d46db8704ba6c2_462aef3b_20261129.png?v=462aef3b",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-92862616da",
+          "name": "Mirassol FC vs Atletico Paranaense | 04:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-92862616da",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-92862616da",
+                  "name": "Mirassol FC vs Atletico Paranaense",
+                  "streams": [
+                    {
+                      "id": "st-92862616da",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b253716c9d",
+                          "name": "Hứa",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842906_hd/1795842906_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Brazil",
+            "team_a": "Mirassol FC",
+            "team_b": "Atletico Paranaense",
+            "logo_a": "https://images.keovip88.net/images/teams/mirassol.png",
+            "logo_b": "https://images.keovip88.net/images/teams/atletico-paranaense.png",
+            "time": "04:30:00",
+            "date": "30/11",
+            "blv": "Hứa",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b0230bc24d46db8704ba6ca_68f5bca1_20261129.png?v=68f5bca1",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-b31556c16d",
-          "name": "Washington Wizards vs Orlando Magic | 05:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b31556c16d",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b31556c16d",
-                  "name": "Washington Wizards vs Orlando Magic",
-                  "streams": [
-                    {
-                      "id": "st-b31556c16d",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-abc1459181",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795842986_hd/1795842986_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Washington Wizards",
-            "team_b": "Orlando Magic",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/f4a3bba0c74c9f2b90bc5861ec26e3c7.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/2566b135b0e54971193a132bd8a1473c.png",
-            "time": "05:00:00",
-            "date": "29/11",
-            "blv": "Nem",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/34838272_9b77fbc6_20261129.png?v=9b77fbc6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-94977e3c31",
-          "name": "Charlotte Hornets vs Brooklyn Nets | 06:00 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-94977e3c31",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-94977e3c31",
-                  "name": "Charlotte Hornets vs Brooklyn Nets",
-                  "streams": [
-                    {
-                      "id": "st-94977e3c31",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ab5de61cdc",
-                          "name": "Điếc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843002_hd/1795843002_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Charlotte Hornets",
-            "team_b": "Brooklyn Nets",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/9e28959b5af233b67c389787d2886c84.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c01b5e6f6659dd42195e9db3aaef13b7.png",
-            "time": "06:00:00",
-            "date": "29/11",
-            "blv": "Điếc",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/35838273_75551c69_20261129.png?v=75551c69",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-0c089ef804",
           "name": "Milwaukee Bucks vs Oklahoma City Thunder | 08:00 29/11",
@@ -2604,10 +2316,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2656,7 +2368,7 @@
             "time": "08:00:00",
             "date": "29/11",
             "blv": "Nem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2676,10 +2388,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2728,7 +2440,7 @@
             "time": "08:00:00",
             "date": "29/11",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2748,10 +2460,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2800,7 +2512,7 @@
             "time": "08:30:00",
             "date": "29/11",
             "blv": "Điếc",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -4274,7 +3986,7 @@
     },
     {
       "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật",
+      "name": "🥊 Võ Thuật (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -4287,10 +3999,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -4339,7 +4051,7 @@
             "time": "06:00:00",
             "date": "29/11",
             "blv": "Cầy",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "vothuat"
           },
           "image": {
@@ -4436,83 +4148,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "name": "🏅 Thể Thao",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-66594143cf",
-          "name": "Michigan Wolverines vs Ohio State Buckeyes | 00:05 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-66594143cf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-66594143cf",
-                  "name": "Michigan Wolverines vs Ohio State Buckeyes",
-                  "streams": [
-                    {
-                      "id": "st-66594143cf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4ead8ffcbd",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843567_hd/1795843567_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NCAA",
-            "team_a": "Michigan Wolverines",
-            "team_b": "Ohio State Buckeyes",
-            "logo_a": "https://static.flashscore.com/res/image/data/OzMivUfM-nPZTIbUt.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/ANx9DtxS-QFYXHIqm.png",
-            "time": "00:05:00",
-            "date": "29/11",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/3p2g8y0os4xw_573676d8_20261129.png?v=573676d8",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-8b1730f1da",
           "name": "Miami Dolphins vs New York Jets | 01:00 30/11",
