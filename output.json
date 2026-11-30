@@ -10,303 +10,15 @@
   },
   "groups": [
     {
-      "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (4 LIVE)",
+      "id": "cate_football",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-7ccc559540",
-          "name": "Toronto Raptors vs Denver Nuggets | 06:00 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7ccc559540",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7ccc559540",
-                  "name": "Toronto Raptors vs Denver Nuggets",
-                  "streams": [
-                    {
-                      "id": "st-7ccc559540",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-095c23109a",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843189_hd/1795843189_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Toronto Raptors",
-            "team_b": "Denver Nuggets",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/3f61db02c20eb73e5f27948b3122f2fb.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/36f49ea85609f6b7b32d9fbcba105c2d.png",
-            "time": "06:00:00",
-            "date": "30/11",
-            "blv": "Nem",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/20938279_1e275ce7_20261130.png?v=1e275ce7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-37708ce8e3",
-          "name": "Detroit Pistons vs Orlando Magic | 06:00 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-37708ce8e3",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-37708ce8e3",
-                  "name": "Detroit Pistons vs Orlando Magic",
-                  "streams": [
-                    {
-                      "id": "st-37708ce8e3",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-229489c04f",
-                          "name": "Vịt",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795968948_hd/1795968948_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Detroit Pistons",
-            "team_b": "Orlando Magic",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/c4677b9a5c8823ad3070069d8741a809.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/2566b135b0e54971193a132bd8a1473c.png",
-            "time": "06:00:00",
-            "date": "30/11",
-            "blv": "Vịt",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/38838276_e18ad968_20261130.png?v=e18ad968",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-ad160fc12a",
-          "name": "Portland Trail Blazers vs New Orleans Pelicans | 06:00 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ad160fc12a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ad160fc12a",
-                  "name": "Portland Trail Blazers vs New Orleans Pelicans",
-                  "streams": [
-                    {
-                      "id": "st-ad160fc12a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-79312af65d",
-                          "name": "Điếc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843232_hd/1795843232_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Portland Trail Blazers",
-            "team_b": "New Orleans Pelicans",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ea86671a348a3277fa075840258d8bc7.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png",
-            "time": "06:00:00",
-            "date": "30/11",
-            "blv": "Điếc",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/34998279_65e73034_20261130.png?v=65e73034",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-b925087f79",
-          "name": "New York Knicks vs Atlanta Hawks | 06:00 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b925087f79",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b925087f79",
-                  "name": "New York Knicks vs Atlanta Hawks",
-                  "streams": [
-                    {
-                      "id": "st-b925087f79",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f502fd9050",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843256_hd/1795843256_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "New York Knicks",
-            "team_b": "Atlanta Hawks",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/c34850b658b2b7735d3bf51912e01bd1.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/57bd383cc8c9b3d4f92a5d1c371e38e9.png",
-            "time": "06:00:00",
-            "date": "30/11",
-            "blv": "Cầy",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/39838277_402f2101_20261130.png?v=402f2101",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-ca6c372daf",
-          "name": "Golden State Warriors vs Los Angeles Clippers | 08:30 30/11",
+          "id": "gv-577c913449",
+          "name": "Goztepe vs Trabzonspor | 23:00 30/11",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -320,23 +32,23 @@
           ],
           "sources": [
             {
-              "id": "src-ca6c372daf",
+              "id": "src-577c913449",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-ca6c372daf",
-                  "name": "Golden State Warriors vs Los Angeles Clippers",
+                  "id": "ct-577c913449",
+                  "name": "Goztepe vs Trabzonspor",
                   "streams": [
                     {
-                      "id": "st-ca6c372daf",
+                      "id": "st-577c913449",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-b4a353cdbb",
-                          "name": "Nem",
+                          "id": "lnk-4d0bc4cbe2",
+                          "name": "Tỵ",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795972307_hd/1795972307_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005206_hd/1796005206_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -356,29 +68,29 @@
             }
           ],
           "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Golden State Warriors",
-            "team_b": "Los Angeles Clippers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/c7341a14964f12885ea2ae80b76cebe8.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/d96dfd2dedd39877ed1f06ea31270a46.png",
-            "time": "08:30:00",
+            "league": "VĐQG Thổ Nhĩ Kỳ",
+            "team_a": "Goztepe",
+            "team_b": "Trabzonspor",
+            "logo_a": "https://images.keovip88.net/images/teams/goztepe.png",
+            "logo_b": "https://images.keovip88.net/images/teams/trabzonspor.png",
+            "time": "23:00:00",
             "date": "30/11",
-            "blv": "Nem",
+            "blv": "Tỵ",
             "is_live": false,
-            "cate_type": "basketball"
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/45998270_613a6ce6_20261130.png?v=613a6ce6",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b0230bd24d46db8704ba80a_42d1f5e5_20261130.png?v=42d1f5e5",
             "width": 1600,
             "height": 1200
           }
         },
         {
-          "id": "gv-f094ce218d",
-          "name": "Sacramento Kings vs Minnesota Timberwolves | 09:00 30/11",
+          "id": "gv-4ed312f522",
+          "name": "Lecce vs Atalanta | 00:30 01/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -392,23 +104,23 @@
           ],
           "sources": [
             {
-              "id": "src-f094ce218d",
+              "id": "src-4ed312f522",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-f094ce218d",
-                  "name": "Sacramento Kings vs Minnesota Timberwolves",
+                  "id": "ct-4ed312f522",
+                  "name": "Lecce vs Atalanta",
                   "streams": [
                     {
-                      "id": "st-f094ce218d",
+                      "id": "st-4ed312f522",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-e2fc3de59b",
-                          "name": "Điếc",
+                          "id": "lnk-c78f147868",
+                          "name": "Súp",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795972323_hd/1795972323_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005694_hd/1796005694_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -428,26 +140,395 @@
             }
           ],
           "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Sacramento Kings",
-            "team_b": "Minnesota Timberwolves",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/b7096093642227c698108ad872603a76.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e97782502546bad80da0347446a3a311.png",
-            "time": "09:00:00",
-            "date": "30/11",
-            "blv": "Điếc",
+            "league": "Seria A",
+            "team_a": "Lecce",
+            "team_b": "Atalanta",
+            "logo_a": "https://images.keovip88.net/images/teams/lecce.png",
+            "logo_b": "https://images.keovip88.net/images/teams/atalanta.png",
+            "time": "00:30:00",
+            "date": "01/12",
+            "blv": "Súp",
             "is_live": false,
-            "cate_type": "basketball"
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/46998271_77ec4db1_20261130.png?v=77ec4db1",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b03824224d46db87046024f_e2c4b680_20261130.png?v=e2c4b680",
             "width": 1600,
             "height": 1200
           }
         },
+        {
+          "id": "gv-87d3f12059",
+          "name": "Cagliari vs AC Milan | 02:45 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-87d3f12059",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-87d3f12059",
+                  "name": "Cagliari vs AC Milan",
+                  "streams": [
+                    {
+                      "id": "st-87d3f12059",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-3f94c09b6e",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005715_hd/1796005715_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Seria A",
+            "team_a": "Cagliari",
+            "team_b": "AC Milan",
+            "logo_a": "https://images.keovip88.net/images/teams/cagliari.png",
+            "logo_b": "https://images.keovip88.net/images/teams/ac-milan.png",
+            "time": "02:45:00",
+            "date": "01/12",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b03824224d46db8704602e6_a28bdb59_20261130.png?v=a28bdb59",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-02cf1fe734",
+          "name": "Espanyol vs Getafe | 03:00 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-02cf1fe734",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-02cf1fe734",
+                  "name": "Espanyol vs Getafe",
+                  "streams": [
+                    {
+                      "id": "st-02cf1fe734",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7c798b4977",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005734_hd/1796005734_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Espanyol",
+            "team_b": "Getafe",
+            "logo_a": "https://images.keovip88.net/images/teams/rcd-espanyol.png",
+            "logo_b": "https://images.keovip88.net/images/teams/getafe.png",
+            "time": "03:00:00",
+            "date": "01/12",
+            "blv": "Tèo",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b03824224d46db8704602f4_61a51792_20261130.png?v=61a51792",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-97a3752179",
+          "name": "SL Benfica vs FC Famalicao | 03:15 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-97a3752179",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-97a3752179",
+                  "name": "SL Benfica vs FC Famalicao",
+                  "streams": [
+                    {
+                      "id": "st-97a3752179",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-d6575101f9",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005765_hd/1796005765_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Bồ Đào Nha",
+            "team_a": "SL Benfica",
+            "team_b": "FC Famalicao",
+            "logo_a": "https://images.keovip88.net/images/teams/benfica.png",
+            "logo_b": "https://images.keovip88.net/images/teams/fc-famalicao.png",
+            "time": "03:15:00",
+            "date": "01/12",
+            "blv": "Mason",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b03824224d46db8704602fa_e645b4d4_20261130.png?v=e645b4d4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-056a560dc1",
+          "name": "Huế FC vs PVF-CAND | 15:30 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-056a560dc1",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-056a560dc1",
+                  "name": "Huế FC vs PVF-CAND",
+                  "streams": [
+                    {
+                      "id": "st-056a560dc1",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4a12c6284c",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795975769_hd/1795975769_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng Nhất Việt Nam",
+            "team_a": "Huế FC",
+            "team_b": "PVF-CAND",
+            "logo_a": "https://images.keovip88.net/images/teams/huda-hue.png",
+            "logo_b": "https://images.keovip88.net/images/teams/pvf-cand.png",
+            "time": "15:30:00",
+            "date": "01/12",
+            "blv": "Tỵ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b04d3bd24d46db8702c828c_a9345763_20261130.png?v=a9345763",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-6c10c11536",
+          "name": "Đồng Tâm Long An vs Lâm Đồng FC | 15:30 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6c10c11536",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6c10c11536",
+                  "name": "Đồng Tâm Long An vs Lâm Đồng FC",
+                  "streams": [
+                    {
+                      "id": "st-6c10c11536",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b317b84e95",
+                          "name": "Hấu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795975806_hd/1795975806_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng Nhất Việt Nam",
+            "team_a": "Đồng Tâm Long An",
+            "team_b": "Lâm Đồng FC",
+            "logo_a": "https://images.keovip88.net/images/teams/dong-tam-long-an.png",
+            "logo_b": "https://images.keovip88.net/images/teams/lam-dong.png",
+            "time": "15:30:00",
+            "date": "01/12",
+            "blv": "Hấu",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b04d3bd24d46db8702c8294_bd093952_20261130.png?v=bd093952",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_basketball",
+      "name": "🏀 Bóng Rổ",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
         {
           "id": "gv-fb0aecf23b",
           "name": "Sri Lanka vs Kuwait | 19:00 30/11",
@@ -588,6 +669,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/22474579_2c6584a3_20261130.png?v=2c6584a3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-1481148cae",
+          "name": "Palestine vs Bahrain | 01:00 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1481148cae",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-1481148cae",
+                  "name": "Palestine vs Bahrain",
+                  "streams": [
+                    {
+                      "id": "st-1481148cae",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-250d8399ef",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005838_hd/1796005838_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Asia Cup Qualifiers",
+            "team_a": "Palestine",
+            "team_b": "Bahrain",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/9844447c15a45ce99567595bb1ea4f36.gif",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/8c461c07aaa52929101f0f3f369ce9a1.gif",
+            "time": "01:00:00",
+            "date": "01/12",
+            "blv": "Cầy",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/33474570_683a3d5f_20261130.png?v=683a3d5f",
             "width": 1600,
             "height": 1200
           }
@@ -1178,6 +1331,78 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "gv-ced415cbf3",
+          "name": "Rzeszow vs GKS Katowice | 23:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ced415cbf3",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-ced415cbf3",
+                  "name": "Rzeszow vs GKS Katowice",
+                  "streams": [
+                    {
+                      "id": "st-ced415cbf3",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-2ca9a800d6",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796005921_hd/1796005921_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Poland Tauron Liga",
+            "team_a": "Rzeszow",
+            "team_b": "GKS Katowice",
+            "logo_a": "https://static.flashscore.com/res/image/data/OIMXc1Fa-ngJXUrWi.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/Mo29kDXg-4GUthy9Q.png",
+            "time": "23:30:00",
+            "date": "30/11",
+            "blv": "Trĩ",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/w4brcyh2dhi4_77d2acde_20261130.png?v=77d2acde",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-54b83275f2",
           "name": "Expressway Co Nữ vs Daejeon JKJ Nữ | 17:00 02/12",
           "type": "single",
@@ -1253,7 +1478,7 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -1266,10 +1491,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1318,7 +1543,7 @@
             "time": "13:00:00",
             "date": "30/11",
             "blv": "Mickey",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "esport"
           },
           "image": {
@@ -1338,10 +1563,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1390,7 +1615,7 @@
             "time": "13:00:00",
             "date": "30/11",
             "blv": "Ngu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "esport"
           },
           "image": {
@@ -1478,155 +1703,11 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao (1 LIVE)",
+      "name": "🏅 Thể Thao",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-e594a778d7",
-          "name": "San Francisco 49ers vs Seattle Seahawks | 04:25 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e594a778d7",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e594a778d7",
-                  "name": "San Francisco 49ers vs Seattle Seahawks",
-                  "streams": [
-                    {
-                      "id": "st-e594a778d7",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-46d1ca6b8a",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795843690_hd/1795843690_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NFL",
-            "team_a": "San Francisco 49ers",
-            "team_b": "Seattle Seahawks",
-            "logo_a": "https://static.flashscore.com/res/image/data/CMor3wZg-fsiWdyRa.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/r3Fomsf5-ER5jeflb.png",
-            "time": "04:25:00",
-            "date": "30/11",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/owvblz1akd8m_cdb00f01_20261130.png?v=cdb00f01",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-fff1631ace",
-          "name": "Las Vegas Raiders vs Cleveland Browns | 08:20 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fff1631ace",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-fff1631ace",
-                  "name": "Las Vegas Raiders vs Cleveland Browns",
-                  "streams": [
-                    {
-                      "id": "st-fff1631ace",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6976fb1c6f",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1795972820_hd/1795972820_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NFL",
-            "team_a": "Las Vegas Raiders",
-            "team_b": "Cleveland Browns",
-            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/UVLlczXJQ1wxxKMT9ShJQw_96x96.png",
-            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/rcEbdDpgOvasova75gwf9g_96x96.png",
-            "time": "08:20:00",
-            "date": "30/11",
-            "blv": "Cận",
-            "is_live": false,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/wu3hkiz61an8_4441efbd_20261130.png?v=4441efbd",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-364988d8d0",
           "name": "Carolina Panthers vs Tampa Bay Buccaneers | 08:15 01/12",
