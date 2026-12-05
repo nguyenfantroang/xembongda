@@ -11,7 +11,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -24,10 +24,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -76,7 +76,7 @@
             "time": "11:00:00",
             "date": "05/12",
             "blv": "Mason",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -96,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -148,7 +148,7 @@
             "time": "12:00:00",
             "date": "05/12",
             "blv": "Mù",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -168,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -220,7 +220,7 @@
             "time": "12:00:00",
             "date": "05/12",
             "blv": "Bee",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -240,10 +240,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -292,7 +292,7 @@
             "time": "12:00:00",
             "date": "05/12",
             "blv": "Trĩ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -312,10 +312,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -364,7 +364,7 @@
             "time": "12:00:00",
             "date": "05/12",
             "blv": "Fin",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -2548,19 +2548,10 @@
             "width": 1600,
             "height": 1200
           }
-        }
-      ]
-    },
-    {
-      "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
+        },
         {
-          "id": "gv-446cdf5b46",
-          "name": "Atlanta Hawks vs Philadelphia 76ers | 07:00 05/12",
+          "id": "gv-e53bc81de5",
+          "name": "Wellington Phoenix vs Adelaide United FC | 09:00 06/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2574,23 +2565,23 @@
           ],
           "sources": [
             {
-              "id": "src-446cdf5b46",
+              "id": "src-e53bc81de5",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-446cdf5b46",
-                  "name": "Atlanta Hawks vs Philadelphia 76ers",
+                  "id": "ct-e53bc81de5",
+                  "name": "Wellington Phoenix vs Adelaide United FC",
                   "streams": [
                     {
-                      "id": "st-446cdf5b46",
+                      "id": "st-e53bc81de5",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-22c927de06",
-                          "name": "Nem",
+                          "id": "lnk-7f75174a47",
+                          "name": "Mason",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796399205_hd/1796399205_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796398911_hd/1796398911_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2610,26 +2601,35 @@
             }
           ],
           "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Atlanta Hawks",
-            "team_b": "Philadelphia 76ers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/57bd383cc8c9b3d4f92a5d1c371e38e9.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/7f086c864d1e283b7862a756f0b88373.png",
-            "time": "07:00:00",
-            "date": "05/12",
-            "blv": "Nem",
+            "league": "VĐQG Úc",
+            "team_a": "Wellington Phoenix",
+            "team_b": "Adelaide United FC",
+            "logo_a": "https://images.keovip88.net/images/teams/wellington-phoenix.png",
+            "logo_b": "https://images.keovip88.net/images/teams/adelaide-united.png",
+            "time": "09:00:00",
+            "date": "06/12",
+            "blv": "Mason",
             "is_live": false,
-            "cate_type": "basketball"
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/30686572_827224cf_20261205.png?v=827224cf",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b0b6b2e24d46db870c66f64_69a3c14c_20261205.png?v=69a3c14c",
             "width": 1600,
             "height": 1200
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "cate_basketball",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
         {
           "id": "gv-47cf2061c9",
           "name": "Dallas Mavericks vs San Antonio Spurs | 09:30 05/12",
@@ -2638,10 +2638,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2690,7 +2690,7 @@
             "time": "09:30:00",
             "date": "05/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2703,78 +2703,6 @@
           }
         },
         {
-          "id": "gv-d54ecc5619",
-          "name": "Goyang Orions vs Anyang Jung Kwan Jang Red Boosters | 12:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d54ecc5619",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-d54ecc5619",
-                  "name": "Goyang Orions vs Anyang Jung Kwan Jang Red Boosters",
-                  "streams": [
-                    {
-                      "id": "st-d54ecc5619",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-5a202912d7",
-                          "name": "Điếc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796399242_hd/1796399242_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Korea Basketball League",
-            "team_a": "Goyang Orions",
-            "team_b": "Anyang Jung Kwan Jang Red Boosters",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/5b0e513f868dee6a403d7d5dfc3628b3.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/a41dc05de91a396420f82f30bab19765.png",
-            "time": "12:00:00",
-            "date": "05/12",
-            "blv": "Điếc",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/21560372_737692ba_20261205.png?v=737692ba",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-b896e47bf4",
           "name": "Changwon LG Sakers vs Daegu KoGas Pegasus | 12:00 05/12",
           "type": "single",
@@ -2782,10 +2710,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2834,7 +2762,7 @@
             "time": "12:00:00",
             "date": "05/12",
             "blv": "Cầy",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2842,6 +2770,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/22560373_49fe4a60_20261205.png?v=49fe4a60",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-d54ecc5619",
+          "name": "Goyang Orions vs Anyang Jung Kwan Jang Red Boosters | 12:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d54ecc5619",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-d54ecc5619",
+                  "name": "Goyang Orions vs Anyang Jung Kwan Jang Red Boosters",
+                  "streams": [
+                    {
+                      "id": "st-d54ecc5619",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-608db0b86f",
+                          "name": "Ben",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796440364_hd/1796440364_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Korea Basketball League",
+            "team_a": "Goyang Orions",
+            "team_b": "Anyang Jung Kwan Jang Red Boosters",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/5b0e513f868dee6a403d7d5dfc3628b3.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/a41dc05de91a396420f82f30bab19765.png",
+            "time": "12:00:00",
+            "date": "05/12",
+            "blv": "Ben",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/21560372_737692ba_20261205.png?v=737692ba",
             "width": 1600,
             "height": 1200
           }
@@ -2874,11 +2874,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-d390215bf1",
-                          "name": "Ben",
+                          "id": "lnk-d2d7fe3e5d",
+                          "name": "Điếc",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796399317_hd/1796399317_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796440411_hd/1796440411_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2905,7 +2905,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e5c63f30ad74c5c5159f1e7695173ae5.png",
             "time": "13:30:00",
             "date": "05/12",
-            "blv": "Ben",
+            "blv": "Điếc",
             "is_live": false,
             "cate_type": "basketball"
           },
@@ -2946,11 +2946,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-8a1dbfaf68",
-                          "name": "Điếc",
+                          "id": "lnk-e637a10e29",
+                          "name": "Ben",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796399363_hd/1796399363_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796440460_hd/1796440460_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2977,7 +2977,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/425cf7236b655f8922a9b53220d3d1b6.png",
             "time": "14:30:00",
             "date": "05/12",
-            "blv": "Điếc",
+            "blv": "Ben",
             "is_live": false,
             "cate_type": "basketball"
           },
@@ -3498,7 +3498,7 @@
     },
     {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3511,10 +3511,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3563,7 +3563,7 @@
             "time": "11:05:00",
             "date": "05/12",
             "blv": "Sún",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
@@ -3939,83 +3939,11 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-af0d57cdea",
-          "name": "San Jose Sharks vs New York Islanders | 07:00 05/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-af0d57cdea",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-af0d57cdea",
-                  "name": "San Jose Sharks vs New York Islanders",
-                  "streams": [
-                    {
-                      "id": "st-af0d57cdea",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7b7fae4fd1",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796400569_hd/1796400569_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NHL",
-            "team_a": "San Jose Sharks",
-            "team_b": "New York Islanders",
-            "logo_a": "https://static.flashscore.com/res/image/data/G6vR82Br-pbMiEVKA.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/GvGTgGdM-2gNm09oB.png",
-            "time": "07:00:00",
-            "date": "05/12",
-            "blv": "Cận",
-            "is_live": false,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/ioa4t4fseywi_f3b1fe69_20261205.png?v=f3b1fe69",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-a9acd6d236",
           "name": "Seattle Kraken vs Anaheim Ducks | 10:00 05/12",
@@ -4024,10 +3952,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -4076,7 +4004,7 @@
             "time": "10:00:00",
             "date": "05/12",
             "blv": "Ngu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "esport"
           },
           "image": {
@@ -4542,7 +4470,7 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -4555,10 +4483,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -4607,7 +4535,7 @@
             "time": "08:00:00",
             "date": "05/12",
             "blv": "Riko",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "rugby"
           },
           "image": {
