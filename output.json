@@ -11,566 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (7 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-d1a2a8171e",
-          "name": "Manchester United vs RB Leipzig | 03:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d1a2a8171e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-d1a2a8171e",
-                  "name": "Manchester United vs RB Leipzig",
-                  "streams": [
-                    {
-                      "id": "st-d1a2a8171e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-25b285503f",
-                          "name": "Off Fan MU: Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796758864_hd/1796758864_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-e128b16ddd",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796657524_hd/1796657524_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C1",
-            "team_a": "Manchester United",
-            "team_b": "RB Leipzig",
-            "logo_a": "https://images.keovip88.net/images/teams/manchester-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/rb-leipzig.png",
-            "time": "03:00:00",
-            "date": "09/12",
-            "blv": "Off Fan MU: Hấu, Bee",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6a94c4cd164566b7f70b434b_166845fa_20261209.png?v=166845fa",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-da4dccd3f2",
-          "name": "Barcelona vs Manchester City | 03:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-da4dccd3f2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-da4dccd3f2",
-                  "name": "Barcelona vs Manchester City",
-                  "streams": [
-                    {
-                      "id": "st-da4dccd3f2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-94914a7e86",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796657600_hd/1796657600_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-ade13d59c6",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796657603_hd/1796657603_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-cf3f679189",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796657607_hd/1796657607_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C1",
-            "team_a": "Barcelona",
-            "team_b": "Manchester City",
-            "logo_a": "https://images.keovip88.net/images/teams/fc-barcelona.png",
-            "logo_b": "https://images.keovip88.net/images/teams/manchester-city.png",
-            "time": "03:00:00",
-            "date": "09/12",
-            "blv": "Chồn, Nem, Ben",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6a92220607a55a68f709da8f_09e5e943_20261209.png?v=09e5e943",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7ecd8ef354",
-          "name": "Napoli vs Club Brugge | 03:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7ecd8ef354",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7ecd8ef354",
-                  "name": "Napoli vs Club Brugge",
-                  "streams": [
-                    {
-                      "id": "st-7ecd8ef354",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6504de7708",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796657499_hd/1796657499_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C1",
-            "team_a": "Napoli",
-            "team_b": "Club Brugge",
-            "logo_a": "https://images.keovip88.net/images/teams/napoli.png",
-            "logo_b": "https://images.keovip88.net/images/teams/club-brugge.png",
-            "time": "03:00:00",
-            "date": "09/12",
-            "blv": "Mason",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6a94c4cd164566b7f70b434c_b8d7aa4c_20261209.png?v=b8d7aa4c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-58bee7e5f0",
-          "name": "Bayern Munich vs Slavia Praha | 03:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-58bee7e5f0",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-58bee7e5f0",
-                  "name": "Bayern Munich vs Slavia Praha",
-                  "streams": [
-                    {
-                      "id": "st-58bee7e5f0",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d0f388c8fc",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796657588_hd/1796657588_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C1",
-            "team_a": "Bayern Munich",
-            "team_b": "Slavia Praha",
-            "logo_a": "https://images.keovip88.net/images/teams/bayern-munchen.png",
-            "logo_b": "https://images.keovip88.net/images/teams/slavia-praha.png",
-            "time": "03:00:00",
-            "date": "09/12",
-            "blv": "Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6a94c4cd164566b7f70b434d_11ee13c9_20261209.png?v=11ee13c9",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-e8e37029fd",
-          "name": "Aston Villa vs Paris Saint Germain | 03:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e8e37029fd",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e8e37029fd",
-                  "name": "Aston Villa vs Paris Saint Germain",
-                  "streams": [
-                    {
-                      "id": "st-e8e37029fd",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-89e253d72b",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796657688_hd/1796657688_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C1",
-            "team_a": "Aston Villa",
-            "team_b": "Paris Saint Germain",
-            "logo_a": "https://images.keovip88.net/images/teams/aston-villa.png",
-            "logo_b": "https://images.keovip88.net/images/teams/paris-saint-germain-psg.png",
-            "time": "03:00:00",
-            "date": "09/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6a93737afccd5ecc44060e21_9fea2357_20261209.png?v=9fea2357",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-34775213a2",
-          "name": "AS Roma vs Sporting CP | 03:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-34775213a2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-34775213a2",
-                  "name": "AS Roma vs Sporting CP",
-                  "streams": [
-                    {
-                      "id": "st-34775213a2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1c560c772d",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796657699_hd/1796657699_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C1",
-            "team_a": "AS Roma",
-            "team_b": "Sporting CP",
-            "logo_a": "https://images.keovip88.net/images/teams/as-roma.png",
-            "logo_b": "https://images.keovip88.net/images/teams/sporting-cp.png",
-            "time": "03:00:00",
-            "date": "09/12",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6a93737afccd5ecc44060e30_4ccb9eed_20261209.png?v=4ccb9eed",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-b0141b987a",
-          "name": "AEK Athens vs Galatasaray | 03:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b0141b987a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b0141b987a",
-                  "name": "AEK Athens vs Galatasaray",
-                  "streams": [
-                    {
-                      "id": "st-b0141b987a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-eb3e63e2ee",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796657715_hd/1796657715_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "C1",
-            "team_a": "AEK Athens",
-            "team_b": "Galatasaray",
-            "logo_a": "https://images.keovip88.net/images/teams/aek-athens.png",
-            "logo_b": "https://images.keovip88.net/images/teams/galatasaray.png",
-            "time": "03:00:00",
-            "date": "09/12",
-            "blv": "Tèo",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6a93737afccd5ecc44060e1f_d63bfec7_20261209.png?v=d63bfec7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-9da746e9b2",
           "name": "Tampines Rovers vs Hồ Chí Minh | 18:30 09/12",
@@ -935,100 +380,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-ab196dff3b",
-          "name": "Atlanta Hawks vs Boston Celtics | 07:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ab196dff3b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ab196dff3b",
-                  "name": "Atlanta Hawks vs Boston Celtics",
-                  "streams": [
-                    {
-                      "id": "st-ab196dff3b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-cec754fae2",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796747971_hd/1796747971_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-46459deaf7",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796747974_hd/1796747974_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Atlanta Hawks",
-            "team_b": "Boston Celtics",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/57bd383cc8c9b3d4f92a5d1c371e38e9.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/ef37e5c1c853e5b689b6791b00e8bc58.png",
-            "time": "07:00:00",
-            "date": "09/12",
-            "blv": "Ben, Chồn",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/21628579_e5f6d06c_20261209.png?v=e5f6d06c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-17f6c4bca2",
           "name": "Memphis Grizzlies vs San Antonio Spurs | 09:30 09/12",
@@ -1037,10 +393,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1057,11 +413,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-2bdc9218bb",
+                          "id": "lnk-71ae07e4e8",
                           "name": "Vịt",
                           "type": "hls",
                           "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796748009_hd/1796748009_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796748009_hd/1796748009_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1074,11 +430,11 @@
                           ]
                         },
                         {
-                          "id": "lnk-1ecce6d817",
+                          "id": "lnk-b42b94dadf",
                           "name": "Cận",
                           "type": "hls",
                           "default": false,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796748013_hd/1796748013_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796748013_hd/1796748013_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1106,7 +462,7 @@
             "time": "09:30:00",
             "date": "09/12",
             "blv": "Vịt, Cận",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1707,11 +1063,155 @@
     },
     {
       "id": "cate_caulong",
-      "name": "🏸 Cầu Lông",
+      "name": "🏸 Cầu Lông (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-16c681832f",
+          "name": "HSBC BWF World Tour Finals 2026 vs HSBC BWF | 08:30 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-16c681832f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-16c681832f",
+                  "name": "HSBC BWF World Tour Finals 2026 vs HSBC BWF",
+                  "streams": [
+                    {
+                      "id": "st-16c681832f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-36126f3920",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796777548_hd/1796777548_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Court 1 Cầu Lông",
+            "team_a": "HSBC BWF World Tour Finals 2026",
+            "team_b": "HSBC BWF",
+            "logo_a": "https://i.ytimg.com/vi/X7QTOmqYRWM/sddefault.jpg",
+            "logo_b": "https://upload.wikimedia.org/wikipedia/en/1/19/BWF_World_Tour_Finals.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+            "time": "08:30:00",
+            "date": "09/12",
+            "blv": "Sún",
+            "is_live": true,
+            "cate_type": "caulong"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/15gtfgopz3yg_1e19c2b8_20261209.png?v=1e19c2b8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-97318ce538",
+          "name": "HSBC BWF World Tour Finals 2026 vs HSBC BWF | 08:30 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-97318ce538",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-97318ce538",
+                  "name": "HSBC BWF World Tour Finals 2026 vs HSBC BWF",
+                  "streams": [
+                    {
+                      "id": "st-97318ce538",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e680e98467",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796777697_hd/1796777697_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "HSBC BWF World Tour Finals 2026",
+            "team_a": "HSBC BWF World Tour Finals 2026",
+            "team_b": "HSBC BWF",
+            "logo_a": "https://ak-d.tripcdn.com/images/0102712000k23svt339FE_W_500_0_R5_Q50.png?proc=source/trip",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyAfbK4t87eIf9WZ5963kB9foa9wT4vdzcB6b1tET9cbg6QwNXRZ4KIFkU&s=10",
+            "time": "08:30:00",
+            "date": "09/12",
+            "blv": "Trĩ",
+            "is_live": true,
+            "cate_type": "caulong"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/i5l8h93anp7w_c419f325_20261209.png?v=c419f325",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-24542b33c1",
           "name": "HSBC BWF World Tour Finals 2026 vs Court 1 | 16:00 09/12",
@@ -2166,7 +1666,7 @@
     },
     {
       "id": "cate_bongban",
-      "name": "🏓 Bóng Bàn",
+      "name": "🏓 Bóng Bàn (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2179,10 +1679,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2199,11 +1699,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-35a26afc3d",
+                          "id": "lnk-61e18043e7",
                           "name": "Bee",
                           "type": "hls",
                           "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796748179_hd/1796748179_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796748179_hd/1796748179_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2231,7 +1731,7 @@
             "time": "11:00:00",
             "date": "09/12",
             "blv": "Bee",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongban"
           },
           "image": {
@@ -2319,7 +1819,7 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2332,10 +1832,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2352,11 +1852,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-47b12af2ef",
+                          "id": "lnk-ba6d9bde03",
                           "name": "Ngu",
                           "type": "hls",
                           "default": true,
-                          "url": "https://tntlrahk96liv.vcdn.cloud/1796748313_hd/1796748313_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1796748313_hd/1796748313_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2384,7 +1884,7 @@
             "time": "10:00:00",
             "date": "09/12",
             "blv": "Ngu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "rugby"
           },
           "image": {
