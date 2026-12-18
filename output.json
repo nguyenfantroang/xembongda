@@ -1172,83 +1172,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-1e6de9979a",
-          "name": "Hapoel Tel-Aviv vs Zalgiris | 01:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1e6de9979a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1e6de9979a",
-                  "name": "Hapoel Tel-Aviv vs Zalgiris",
-                  "streams": [
-                    {
-                      "id": "st-1e6de9979a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e373991b81",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797213985_hd/1797213985_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "EuroLeague",
-            "team_a": "Hapoel Tel-Aviv",
-            "team_b": "Zalgiris",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/3cf0f296f43dd0a1184d339fd24c97af.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/cf2957a0cbc4d855d7204f2154e2971f.png",
-            "time": "01:00:00",
-            "date": "18/12",
-            "blv": "Chồn",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/29703278_b464dbbf_20261218.png?v=b464dbbf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-d97023c456",
           "name": "Indiana Pacers vs Portland Trail Blazers | 07:00 18/12",
@@ -1257,10 +1185,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1309,7 +1237,7 @@
             "time": "07:00:00",
             "date": "18/12",
             "blv": "Chồn",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1329,10 +1257,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1381,7 +1309,7 @@
             "time": "07:00:00",
             "date": "18/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1401,10 +1329,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1453,7 +1381,7 @@
             "time": "09:00:00",
             "date": "18/12",
             "blv": "Vịt",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2414,7 +2342,7 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2427,10 +2355,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2479,7 +2407,7 @@
             "time": "07:00:00",
             "date": "18/12",
             "blv": "Ngu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "esport"
           },
           "image": {
@@ -2487,78 +2415,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/qfrc21x8m00y_a6858e18_20261218.png?v=a6858e18",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-06b0defa90",
-          "name": "WPT World Championship vs Main Event  Day 3 | 07:00 18/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-06b0defa90",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-06b0defa90",
-                  "name": "WPT World Championship vs Main Event  Day 3",
-                  "streams": [
-                    {
-                      "id": "st-06b0defa90",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-eb6ac4f8b5",
-                          "name": "Ngu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797213471_hd/1797213471_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "WPT",
-            "team_a": "WPT World Championship",
-            "team_b": "Main Event  Day 3",
-            "logo_a": "https://preview.thenewsmarket.com/Previews/WYNN/StillAssets/1920x1080/616808.jpg",
-            "logo_b": "https://preview.thenewsmarket.com/Previews/WYNN/StillAssets/1920x1080/616808.jpg",
-            "time": "07:00:00",
-            "date": "18/12",
-            "blv": "Ngu",
-            "is_live": false,
-            "cate_type": "esport"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/oaq05416d8t6_101b00d3_20261218.png?v=101b00d3",
             "width": 1600,
             "height": 1200
           }
@@ -3008,7 +2864,7 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
+      "name": "🏅 Thể Thao (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -3021,10 +2877,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3073,7 +2929,7 @@
             "time": "08:00:00",
             "date": "18/12",
             "blv": "Cận",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "rugby"
           },
           "image": {
@@ -3093,10 +2949,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3145,7 +3001,7 @@
             "time": "08:15:00",
             "date": "18/12",
             "blv": "Riko",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "rugby"
           },
           "image": {
@@ -3165,10 +3021,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3217,7 +3073,7 @@
             "time": "09:00:00",
             "date": "18/12",
             "blv": "Fin",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "rugby"
           },
           "image": {
