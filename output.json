@@ -11,324 +11,36 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-47c45ba8ac",
-          "name": "Bali United FC vs Persebaya Surabaya | 15:30 26/12",
+          "id": "gv-f2245584ac",
+          "name": "Garudayaksa vs Adhyaksa Farmel FC | 19:00 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-47c45ba8ac",
+              "id": "src-f2245584ac",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-47c45ba8ac",
-                  "name": "Bali United FC vs Persebaya Surabaya",
+                  "id": "ct-f2245584ac",
+                  "name": "Garudayaksa vs Adhyaksa Farmel FC",
                   "streams": [
                     {
-                      "id": "st-47c45ba8ac",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-851f0ff76c",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798049423_hd/1798049423_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Indonesia",
-            "team_a": "Bali United FC",
-            "team_b": "Persebaya Surabaya",
-            "logo_a": "https://images.keovip88.net/images/teams/bali-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/persebaya-surabaya.png",
-            "time": "15:30:00",
-            "date": "26/12",
-            "blv": "Tỵ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477ae0cc820fc8fb39c1a_a00270c4_20261226.png?v=a00270c4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-19e4c7ded8",
-          "name": "Malut United vs Dewa United FC | 15:30 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-19e4c7ded8",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-19e4c7ded8",
-                  "name": "Malut United vs Dewa United FC",
-                  "streams": [
-                    {
-                      "id": "st-19e4c7ded8",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-db0afb832d",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798049490_hd/1798049490_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Indonesia",
-            "team_a": "Malut United",
-            "team_b": "Dewa United FC",
-            "logo_a": "https://images.keovip88.net/images/teams/malut-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/dewa-united-fc.png",
-            "time": "15:30:00",
-            "date": "26/12",
-            "blv": "Súp",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477ae0cc820fc8fb39c22_f91d93af_20261226.png?v=f91d93af",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7ef728301e",
-          "name": "Western Sydney Wanderers vs Newcastle Jets FC | 15:40 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7ef728301e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7ef728301e",
-                  "name": "Western Sydney Wanderers vs Newcastle Jets FC",
-                  "streams": [
-                    {
-                      "id": "st-7ef728301e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1878ab922d",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798049531_hd/1798049531_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Úc",
-            "team_a": "Western Sydney Wanderers",
-            "team_b": "Newcastle Jets FC",
-            "logo_a": "https://images.keovip88.net/images/teams/western-sydney.png",
-            "logo_b": "https://images.keovip88.net/images/teams/newcastle-jets.png",
-            "time": "15:40:00",
-            "date": "26/12",
-            "blv": "Hấu",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477ae0cc820fc8fb39c44_dee2165c_20261226.png?v=dee2165c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-64a5334f9a",
-          "name": "Buriram United vs Bangkok United FC | 18:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-64a5334f9a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-64a5334f9a",
-                  "name": "Buriram United vs Bangkok United FC",
-                  "streams": [
-                    {
-                      "id": "st-64a5334f9a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f75dc6827c",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798049591_hd/1798049591_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Thái Lan",
-            "team_a": "Buriram United",
-            "team_b": "Bangkok United FC",
-            "logo_a": "https://images.keovip88.net/images/teams/buriram-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/bangkok-united-fc.png",
-            "time": "18:00:00",
-            "date": "26/12",
-            "blv": "Tèo",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477ae0cc820fc8fb39c57_92b6ecb5_20261226.png?v=92b6ecb5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-ab8487c227",
-          "name": "Prachuap Khiri Khan vs Ayutthaya United | 18:30 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ab8487c227",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ab8487c227",
-                  "name": "Prachuap Khiri Khan vs Ayutthaya United",
-                  "streams": [
-                    {
-                      "id": "st-ab8487c227",
+                      "id": "st-f2245584ac",
                       "name": "GV",
                       "stream_links": [
                         {
@@ -356,22 +68,22 @@
             }
           ],
           "org_metadata": {
-            "league": "VĐQG Thái Lan",
-            "team_a": "Prachuap Khiri Khan",
-            "team_b": "Ayutthaya United",
-            "logo_a": "https://images.keovip88.net/images/teams/prachuap-khiri-khan.png",
-            "logo_b": "https://images.keovip88.net/images/teams/ayutthaya-united.png",
-            "time": "18:30:00",
+            "league": "VĐQG Indonesia",
+            "team_a": "Garudayaksa",
+            "team_b": "Adhyaksa Farmel FC",
+            "logo_a": "https://images.keovip88.net/images/teams/garudayaksa.png",
+            "logo_b": "https://images.keovip88.net/images/teams/adhyaksa-farmel-fc.png",
+            "time": "19:00:00",
             "date": "26/12",
             "blv": "Trĩ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477ae0cc820fc8fb39c63_2370f1dc_20261226.png?v=2370f1dc",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477ae0cc820fc8fb39c8a_82bfb663_20261226.png?v=82bfb663",
             "width": 1600,
             "height": 1200
           }
@@ -384,10 +96,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -436,7 +148,7 @@
             "time": "19:00:00",
             "date": "26/12",
             "blv": "Ngu",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -456,10 +168,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -508,7 +220,7 @@
             "time": "19:00:00",
             "date": "26/12",
             "blv": "Tỵ",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -528,10 +240,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -580,7 +292,7 @@
             "time": "19:15:00",
             "date": "26/12",
             "blv": "Cận",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -593,78 +305,6 @@
           }
         },
         {
-          "id": "gv-7b04fe0a98",
-          "name": "Chiangrai United vs Rayong FC | 19:30 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7b04fe0a98",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7b04fe0a98",
-                  "name": "Chiangrai United vs Rayong FC",
-                  "streams": [
-                    {
-                      "id": "st-7b04fe0a98",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-618cf0c175",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050750_hd/1798050750_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Thái Lan",
-            "team_a": "Chiangrai United",
-            "team_b": "Rayong FC",
-            "logo_a": "https://images.keovip88.net/images/teams/chiangrai-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/rayong-fc.png",
-            "time": "19:30:00",
-            "date": "26/12",
-            "blv": "Hấu",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477af0cc820fc8fb39cdc_15225088_20261226.png?v=15225088",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-8402d1edcb",
           "name": "Aston Villa vs Leeds United | 19:30 26/12",
           "type": "single",
@@ -672,10 +312,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -724,7 +364,7 @@
             "time": "19:30:00",
             "date": "26/12",
             "blv": "Súp",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
@@ -737,38 +377,38 @@
           }
         },
         {
-          "id": "gv-f7aede1b5a",
-          "name": "Club Brugge vs Sporting Charleroi | 19:30 26/12",
+          "id": "gv-7b04fe0a98",
+          "name": "Chiangrai United vs Rayong FC | 19:30 26/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
             {
-              "id": "src-f7aede1b5a",
+              "id": "src-7b04fe0a98",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-f7aede1b5a",
-                  "name": "Club Brugge vs Sporting Charleroi",
+                  "id": "ct-7b04fe0a98",
+                  "name": "Chiangrai United vs Rayong FC",
                   "streams": [
                     {
-                      "id": "st-f7aede1b5a",
+                      "id": "st-7b04fe0a98",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-ee7d3198c4",
-                          "name": "Điếc",
+                          "id": "lnk-618cf0c175",
+                          "name": "Hấu",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050790_hd/1798050790_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050750_hd/1798050750_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -788,327 +428,22 @@
             }
           ],
           "org_metadata": {
-            "league": "VĐQG Bỉ",
-            "team_a": "Club Brugge",
-            "team_b": "Sporting Charleroi",
-            "logo_a": "https://images.keovip88.net/images/teams/club-brugge.png",
-            "logo_b": "https://images.keovip88.net/images/teams/charleroi.png",
+            "league": "VĐQG Thái Lan",
+            "team_a": "Chiangrai United",
+            "team_b": "Rayong FC",
+            "logo_a": "https://images.keovip88.net/images/teams/chiangrai-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/rayong-fc.png",
             "time": "19:30:00",
             "date": "26/12",
-            "blv": "Điếc",
-            "is_live": false,
+            "blv": "Hấu",
+            "is_live": true,
             "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477af0cc820fc8fb39cd0_32f53989_20261226.png?v=32f53989",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-b7c074cb21",
-          "name": "Everton vs Sunderland | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b7c074cb21",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b7c074cb21",
-                  "name": "Everton vs Sunderland",
-                  "streams": [
-                    {
-                      "id": "st-b7c074cb21",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a9b24dd673",
-                          "name": "Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050975_hd/1798050975_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Everton",
-            "team_b": "Sunderland",
-            "logo_a": "https://images.keovip88.net/images/teams/everton.png",
-            "logo_b": "https://images.keovip88.net/images/teams/sunderland-afc.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "Tỵ",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e3b_f6211698_20261226.png?v=f6211698",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-1aede014f9",
-          "name": "Fulham vs Brighton   Hove Albion | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1aede014f9",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1aede014f9",
-                  "name": "Fulham vs Brighton   Hove Albion",
-                  "streams": [
-                    {
-                      "id": "st-1aede014f9",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-575dbdc38e",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798051059_hd/1798051059_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Fulham",
-            "team_b": "Brighton   Hove Albion",
-            "logo_a": "https://images.keovip88.net/images/teams/fulham.png",
-            "logo_b": "https://images.keovip88.net/images/teams/brighton-hove-albion.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e3f_96dd2eb5_20261226.png?v=96dd2eb5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-fdade4cd69",
-          "name": "Ipswich vs Brentford | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fdade4cd69",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-fdade4cd69",
-                  "name": "Ipswich vs Brentford",
-                  "streams": [
-                    {
-                      "id": "st-fdade4cd69",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-f40045dcd8",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798051149_hd/1798051149_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Ipswich",
-            "team_b": "Brentford",
-            "logo_a": "https://images.keovip88.net/images/teams/ipswich-town.png",
-            "logo_b": "https://images.keovip88.net/images/teams/brentford.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "Ben",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e43_66f72800_20261226.png?v=66f72800",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-a4cf4c8f7c",
-          "name": "Tottenham Hotspur vs AFC Bournemouth | 22:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-a4cf4c8f7c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-a4cf4c8f7c",
-                  "name": "Tottenham Hotspur vs AFC Bournemouth",
-                  "streams": [
-                    {
-                      "id": "st-a4cf4c8f7c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0840d4c2f7",
-                          "name": "Mason + Mù",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798051407_hd/1798051407_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-af4162178b",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798051416_hd/1798051416_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Tottenham Hotspur",
-            "team_b": "AFC Bournemouth",
-            "logo_a": "https://images.keovip88.net/images/teams/tottenham-hotspur.png",
-            "logo_b": "https://images.keovip88.net/images/teams/afc-bournemouth.png",
-            "time": "22:00:00",
-            "date": "26/12",
-            "blv": "Mason + Mù, Ngọng",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e4a_49aa5916_20261226.png?v=49aa5916",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477af0cc820fc8fb39cdc_15225088_20261226.png?v=15225088",
             "width": 1600,
             "height": 1200
           }
@@ -1474,6 +809,311 @@
           }
         },
         {
+          "id": "gv-b7c074cb21",
+          "name": "Everton vs Sunderland | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b7c074cb21",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-b7c074cb21",
+                  "name": "Everton vs Sunderland",
+                  "streams": [
+                    {
+                      "id": "st-b7c074cb21",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a9b24dd673",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050975_hd/1798050975_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Everton",
+            "team_b": "Sunderland",
+            "logo_a": "https://images.keovip88.net/images/teams/everton.png",
+            "logo_b": "https://images.keovip88.net/images/teams/sunderland-afc.png",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "Tỵ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e3b_f6211698_20261226.png?v=f6211698",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-1aede014f9",
+          "name": "Fulham vs Brighton   Hove Albion | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1aede014f9",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-1aede014f9",
+                  "name": "Fulham vs Brighton   Hove Albion",
+                  "streams": [
+                    {
+                      "id": "st-1aede014f9",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-575dbdc38e",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798051059_hd/1798051059_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Fulham",
+            "team_b": "Brighton   Hove Albion",
+            "logo_a": "https://images.keovip88.net/images/teams/fulham.png",
+            "logo_b": "https://images.keovip88.net/images/teams/brighton-hove-albion.png",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e3f_96dd2eb5_20261226.png?v=96dd2eb5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-fdade4cd69",
+          "name": "Ipswich vs Brentford | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fdade4cd69",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-fdade4cd69",
+                  "name": "Ipswich vs Brentford",
+                  "streams": [
+                    {
+                      "id": "st-fdade4cd69",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-112af69d90",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798274488_hd/1798274488_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Ipswich",
+            "team_b": "Brentford",
+            "logo_a": "https://images.keovip88.net/images/teams/ipswich-town.png",
+            "logo_b": "https://images.keovip88.net/images/teams/brentford.png",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e43_66f72800_20261226.png?v=66f72800",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-a4cf4c8f7c",
+          "name": "Tottenham Hotspur vs AFC Bournemouth | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a4cf4c8f7c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a4cf4c8f7c",
+                  "name": "Tottenham Hotspur vs AFC Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-a4cf4c8f7c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-88c8ef5048",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798272968_hd/1798272968_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-af4162178b",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798051416_hd/1798051416_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Tottenham Hotspur",
+            "team_b": "AFC Bournemouth",
+            "logo_a": "https://images.keovip88.net/images/teams/tottenham-hotspur.png",
+            "logo_b": "https://images.keovip88.net/images/teams/afc-bournemouth.png",
+            "time": "22:00:00",
+            "date": "26/12",
+            "blv": "Mason, Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2477b00cc820fc8fb39e4a_49aa5916_20261226.png?v=49aa5916",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-14d77695a9",
           "name": "OH Leuven vs Westerlo | 00:15 27/12",
           "type": "single",
@@ -1633,6 +1273,78 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-a249aabb84",
+          "name": "Melbourne City vs Auckland FC | 14:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a249aabb84",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a249aabb84",
+                  "name": "Melbourne City vs Auckland FC",
+                  "streams": [
+                    {
+                      "id": "st-a249aabb84",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-023593129f",
+                          "name": "Tỵ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798185805_hd/1798185805_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Úc",
+            "team_a": "Melbourne City",
+            "team_b": "Auckland FC",
+            "logo_a": "https://images.keovip88.net/images/teams/melbourne-city.png",
+            "logo_b": "https://images.keovip88.net/images/teams/auckland-fc.png",
+            "time": "14:00:00",
+            "date": "27/12",
+            "blv": "Tỵ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2db20c1337849993471716_20e65e87_20261226.png?v=20e65e87",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
@@ -1643,366 +1355,6 @@
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-b51b903615",
-          "name": "Busan KTF Magicwings vs Jeonju KCC Egis | 14:30 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b51b903615",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b51b903615",
-                  "name": "Busan KTF Magicwings vs Jeonju KCC Egis",
-                  "streams": [
-                    {
-                      "id": "st-b51b903615",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6a15cada00",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798185356_hd/1798185356_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Korea Basketball League",
-            "team_a": "Busan KTF Magicwings",
-            "team_b": "Jeonju KCC Egis",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/2cf065fbe1f93fb229c981c1d88d9618.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/a2ba5e8d224376506856ad5dd34de831.png",
-            "time": "14:30:00",
-            "date": "26/12",
-            "blv": "Cầy",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/38860372_12c06e78_20261226.png?v=12c06e78",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-16b2f6e00e",
-          "name": "Tasmania JackJumpers vs South East Melbourne Phoenix | 15:30 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-16b2f6e00e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-16b2f6e00e",
-                  "name": "Tasmania JackJumpers vs South East Melbourne Phoenix",
-                  "streams": [
-                    {
-                      "id": "st-16b2f6e00e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6c3e883414",
-                          "name": "Vịt",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798044389_hd/1798044389_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball League(Australia)",
-            "team_a": "Tasmania JackJumpers",
-            "team_b": "South East Melbourne Phoenix",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/b4775c62432e01185c4fd9669952b258.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/e5c63f30ad74c5c5159f1e7695173ae5.png",
-            "time": "15:30:00",
-            "date": "26/12",
-            "blv": "Vịt",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/14132279_b31151b7_20261226.png?v=b31151b7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-cabab20f69",
-          "name": "Shanxi Loongs Fenjiu vs QingDao Eagles | 18:35 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-cabab20f69",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-cabab20f69",
-                  "name": "Shanxi Loongs Fenjiu vs QingDao Eagles",
-                  "streams": [
-                    {
-                      "id": "st-cabab20f69",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0cb369c015",
-                          "name": "Mickey",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798049833_hd/1798049833_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Shanxi Loongs Fenjiu",
-            "team_b": "QingDao Eagles",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/2b1276c6b68b581bd3023f5f11bb6f44.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/cbbeaf29a9996f0500e140e33cb780ae.png",
-            "time": "18:35:00",
-            "date": "26/12",
-            "blv": "Mickey",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/38973478_75db782d_20261226.png?v=75db782d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-b802b91e18",
-          "name": "Beijing Shougang Ducks vs Guangdong Southern Tigers | 18:35 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b802b91e18",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b802b91e18",
-                  "name": "Beijing Shougang Ducks vs Guangdong Southern Tigers",
-                  "streams": [
-                    {
-                      "id": "st-b802b91e18",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-aa3e6219f1",
-                          "name": "Cầy",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798049889_hd/1798049889_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Beijing Shougang Ducks",
-            "team_b": "Guangdong Southern Tigers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/58867afcb7d9cb68ffd5338c62c7af6a.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/37b8668860b7f12aeb8a40fafaaa2e83.png",
-            "time": "18:35:00",
-            "date": "26/12",
-            "blv": "Cầy",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/39973479_b9d2d653_20261226.png?v=b9d2d653",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-c3dfec94ac",
-          "name": "Jilin Northeast Tigers vs Beijing Royal Fighters | 18:35 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c3dfec94ac",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c3dfec94ac",
-                  "name": "Jilin Northeast Tigers vs Beijing Royal Fighters",
-                  "streams": [
-                    {
-                      "id": "st-c3dfec94ac",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-16194adc6f",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798050182_hd/1798050182_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Chinese Basketball Association",
-            "team_a": "Jilin Northeast Tigers",
-            "team_b": "Beijing Royal Fighters",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/9b1edb3adebae8211e057008d8352b03.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/af8d9f59130550be6228fcd35c70ae11.png",
-            "time": "18:35:00",
-            "date": "26/12",
-            "blv": "Mason",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/37973477_6c8cbe4a_20261226.png?v=6c8cbe4a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-699d2b7f5e",
           "name": "Orlando Magic vs Toronto Raptors | 07:00 27/12",
@@ -2175,11 +1527,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-a193e708e2",
-                          "name": "Điếc",
+                          "id": "lnk-60baab3a50",
+                          "name": "Sún",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798185578_hd/1798185578_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798285098_hd/1798285098_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2206,7 +1558,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c4677b9a5c8823ad3070069d8741a809.png",
             "time": "08:00:00",
             "date": "27/12",
-            "blv": "Điếc",
+            "blv": "Sún",
             "is_live": false,
             "cate_type": "basketball"
           },
@@ -2535,11 +1887,11 @@
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-7f388bde12",
-                          "name": "Điếc",
+                          "id": "lnk-8c1d942631",
+                          "name": "Cú",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798185726_hd/1798185726_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798285111_hd/1798285111_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2566,7 +1918,7 @@
             "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/690d69ad99fc8d3bd6fe4a7131521421.png",
             "time": "13:00:00",
             "date": "27/12",
-            "blv": "Điếc",
+            "blv": "Cú",
             "is_live": false,
             "cate_type": "basketball"
           },
@@ -2726,381 +2078,12 @@
       ]
     },
     {
-      "id": "cate_tennis",
-      "name": "🎾 Tennis (1 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-015443739a",
-          "name": "Elena Rybakina vs Aryna Sabalenka | 12:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-015443739a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-015443739a",
-                  "name": "Elena Rybakina vs Aryna Sabalenka",
-                  "streams": [
-                    {
-                      "id": "st-015443739a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-111fc44a62",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798250863_hd/1798250863_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "The Six",
-            "team_a": "Elena Rybakina",
-            "team_b": "Aryna Sabalenka",
-            "logo_a": "https://static.flashscore.com/res/image/data/nwc71xXg-2wyL104C.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/xhwEtyEa-I9HZAz1R.png",
-            "time": "12:00:00",
-            "date": "26/12",
-            "blv": "Ben",
-            "is_live": true,
-            "cate_type": "tennis"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/yg0snip1lsgh_cbfdacf6_20261226.png?v=cbfdacf6",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
       "id": "cate_bongchuyen",
-      "name": "🏐 Bóng Chuyền (3 LIVE)",
+      "name": "🏐 Bóng Chuyền (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-15f8810a31",
-          "name": "Toray Arrows Nữ vs Hisamitsu Springs Nữ | 11:05 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-15f8810a31",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-15f8810a31",
-                  "name": "Toray Arrows Nữ vs Hisamitsu Springs Nữ",
-                  "streams": [
-                    {
-                      "id": "st-15f8810a31",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-326ceddf75",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798184769_hd/1798184769_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nhật Bản SV. League",
-            "team_a": "Toray Arrows Nữ",
-            "team_b": "Hisamitsu Springs Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/IT5JALxS-pxaNm0c7.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/djDTeKyB-v3YmnHll.png",
-            "time": "11:05:00",
-            "date": "26/12",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/anukotug13sx_0436d00f_20261226.png?v=0436d00f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-3048bc2021",
-          "name": "Tokyo Great Bears vs Osaka Bluteon | 12:05 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3048bc2021",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-3048bc2021",
-                  "name": "Tokyo Great Bears vs Osaka Bluteon",
-                  "streams": [
-                    {
-                      "id": "st-3048bc2021",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a0bc6c6ca4",
-                          "name": "Cận",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798184842_hd/1798184842_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Nhật Bản SV. League",
-            "team_a": "Tokyo Great Bears",
-            "team_b": "Osaka Bluteon",
-            "logo_a": "https://static.flashscore.com/res/image/data/nPIjMRDa-ClfDFeGt.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/4Iy0qY9r-00cxMtCc.png",
-            "time": "12:05:00",
-            "date": "26/12",
-            "blv": "Cận",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/hj2xmfol98pn_442a5bd5_20261226.png?v=442a5bd5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-1a4a6d3bf4",
-          "name": "Expressway Co Nữ vs IBK Nữ | 14:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1a4a6d3bf4",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1a4a6d3bf4",
-                  "name": "Expressway Co Nữ vs IBK Nữ",
-                  "streams": [
-                    {
-                      "id": "st-1a4a6d3bf4",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6257807990",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798184909_hd/1798184909_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hàn Quốc Volleyball League Nữ",
-            "team_a": "Expressway Co Nữ",
-            "team_b": "IBK Nữ",
-            "logo_a": "https://static.flashscore.com/res/image/data/2wkn81yB-WnWXnBkk.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/GCVCfeyS-8pDUfQGg.png",
-            "time": "14:00:00",
-            "date": "26/12",
-            "blv": "Sún",
-            "is_live": true,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/2mgg8e7r91yf_dbb13fb3_20261226.png?v=dbb13fb3",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-590cf8b42f",
-          "name": "Ziraat Bankasi vs Istanbul GSK | 18:00 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-590cf8b42f",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-590cf8b42f",
-                  "name": "Ziraat Bankasi vs Istanbul GSK",
-                  "streams": [
-                    {
-                      "id": "st-590cf8b42f",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-52fa79e271",
-                          "name": "Sún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798052029_hd/1798052029_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Turkey Sultanlar Ligi",
-            "team_a": "Ziraat Bankasi",
-            "team_b": "Istanbul GSK",
-            "logo_a": "https://static.flashscore.com/res/image/data/nN1hHJYA-vaQC7xt4.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/8CHi7lwS-EiasJpFF.png",
-            "time": "18:00:00",
-            "date": "26/12",
-            "blv": "Sún",
-            "is_live": false,
-            "cate_type": "bongchuyen"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/sq8ceczqxb9o_ecd7fd63_20261226.png?v=ecd7fd63",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-c03e56cbce",
           "name": "Altekma vs Fenerbahce | 20:00 26/12",
@@ -3109,10 +2092,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -3161,7 +2144,7 @@
             "time": "20:00:00",
             "date": "26/12",
             "blv": "Chồn",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "bongchuyen"
           },
           "image": {
@@ -3469,10 +2452,19 @@
             "width": 1600,
             "height": 1200
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "cate_vothuat",
+      "name": "🥊 Võ Thuật",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
         {
-          "id": "gv-edbcb62dc8",
-          "name": "CS2-MaceMedia VOID Masters 2026 vs CS2-MaceMedia VOID Masters 2026 | 14:00 26/12",
+          "id": "gv-8435145b25",
+          "name": "Rajadamnern vs All Star Fight by Buakaw | 19:00 28/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -3486,23 +2478,23 @@
           ],
           "sources": [
             {
-              "id": "src-edbcb62dc8",
+              "id": "src-8435145b25",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-edbcb62dc8",
-                  "name": "CS2-MaceMedia VOID Masters 2026 vs CS2-MaceMedia VOID Masters 2026",
+                  "id": "ct-8435145b25",
+                  "name": "Rajadamnern vs All Star Fight by Buakaw",
                   "streams": [
                     {
-                      "id": "st-edbcb62dc8",
+                      "id": "st-8435145b25",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-974ff2a9d3",
-                          "name": "Mickey",
+                          "id": "lnk-ed5dc6425a",
+                          "name": "Cú",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798184623_hd/1798184623_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798274697_hd/1798274697_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -3522,35 +2514,98 @@
             }
           ],
           "org_metadata": {
-            "league": "CS2-MaceMedia VOID Masters 2026",
-            "team_a": "CS2-MaceMedia VOID Masters 2026",
-            "team_b": "CS2-MaceMedia VOID Masters 2026",
-            "logo_a": "https://liquipedia.net/commons/images/5/58/VOID_Masters_2026.jpg",
-            "logo_b": "https://liquipedia.net/commons/images/5/58/VOID_Masters_2026.jpg",
-            "time": "14:00:00",
-            "date": "26/12",
-            "blv": "Mickey",
+            "league": "Rajadamnern x All Star Fight by Buakaw",
+            "team_a": "Rajadamnern",
+            "team_b": "All Star Fight by Buakaw",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdprseCuNK4No-VZkrBxYCKxO83ZZ34cVyEJWdhpVeMr9tv-54RXWtOixz&s=10",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoIHQxmBkreSQSjdJRaFTPj1WOhdvXOUH1L-3sAPWYK1J5Hjv_Jidd-80&s=10",
+            "time": "19:00:00",
+            "date": "28/12",
+            "blv": "Cú",
             "is_live": false,
-            "cate_type": "esport"
+            "cate_type": "vothuat"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/txpu7gk24c3n_a32f0783_20261226.png?v=a32f0783",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/raaa3bp40ect_89d05371_20261226.png?v=89d05371",
             "width": 1600,
             "height": 1200
           }
-        }
-      ]
-    },
-    {
-      "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
+        },
+        {
+          "id": "gv-94829bc0d0",
+          "name": "K-1 WORLD MAX 2026 – FINAL 8 vs MAX 2026 – FINAL 8 | 11:00 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-94829bc0d0",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-94829bc0d0",
+                  "name": "K-1 WORLD MAX 2026 – FINAL 8 vs MAX 2026 – FINAL 8",
+                  "streams": [
+                    {
+                      "id": "st-94829bc0d0",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-059ddd0e1d",
+                          "name": "Cầy",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798274725_hd/1798274725_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "K-1 WORLD MAX 2026 – FINAL 8",
+            "team_a": "K-1 WORLD MAX 2026 – FINAL 8",
+            "team_b": "MAX 2026 – FINAL 8",
+            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpHpqUyq0o7dyVTe1X2Wcxrl5U6IBiq1Aa022QOJaWZA&s=10",
+            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr6y9Ku70OUyTiB_BM_RbuifhB9WcLojA9G9S5s76IwlNWoFMnB84F_tpg&s=10",
+            "time": "11:00:00",
+            "date": "29/12",
+            "blv": "Cầy",
+            "is_live": false,
+            "cate_type": "vothuat"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/o6rxtrc7bzs6_2c102ec5_20261226.png?v=2c102ec5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-b9929c66d6",
           "name": "Super RIZIN.6 vs Super RIZIN.6 | 11:00 31/12",
