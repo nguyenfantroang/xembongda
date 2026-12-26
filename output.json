@@ -11,405 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-14d77695a9",
-          "name": "OH Leuven vs Westerlo | 00:15 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-14d77695a9",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-14d77695a9",
-                  "name": "OH Leuven vs Westerlo",
-                  "streams": [
-                    {
-                      "id": "st-14d77695a9",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-744b9b605e",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798086434_hd/1798086434_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Bỉ",
-            "team_a": "OH Leuven",
-            "team_b": "Westerlo",
-            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/9W4VKkg6FW8LsS3YzAlFqg_96x96.png",
-            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/mYdYJ-mIL4MpB8jy9cY-SQ_96x96.png",
-            "time": "00:15:00",
-            "date": "27/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/9uodrzfq3gnm_61718a1d_20261227.png?v=61718a1d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-da9b0a5f5a",
-          "name": "Hull City vs Liverpool | 00:30 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-da9b0a5f5a",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-da9b0a5f5a",
-                  "name": "Hull City vs Liverpool",
-                  "streams": [
-                    {
-                      "id": "st-da9b0a5f5a",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-0584243450",
-                          "name": "Đầu cầu cò: Thìn + Tỵ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798086523_hd/1798086523_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-4e021c6856",
-                          "name": "Mù",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798303429_hd/1798303429_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Hull City",
-            "team_b": "Liverpool",
-            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/riiyZbb1JHuFQgZ3831jUQ_96x96.png",
-            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/nGfV05dipbAc7zzojivKew_96x96.png",
-            "time": "00:30:00",
-            "date": "27/12",
-            "blv": "Đầu cầu cò: Thìn + Tỵ, Mù",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/8d0gor0x3ilo_39412be0_20261227.png?v=39412be0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7d0b2c30db",
-          "name": "La Louviere vs Red Star Waasland-Beveren | 02:45 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7d0b2c30db",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7d0b2c30db",
-                  "name": "La Louviere vs Red Star Waasland-Beveren",
-                  "streams": [
-                    {
-                      "id": "st-7d0b2c30db",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-1b73f00c58",
-                          "name": "Tèo",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798299865_hd/1798299865_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Bỉ",
-            "team_a": "La Louviere",
-            "team_b": "Red Star Waasland-Beveren",
-            "logo_a": "https://images.keovip88.net/images/teams/lalouviere.png",
-            "logo_b": "https://images.keovip88.net/images/teams/red-star-waasland.png",
-            "time": "02:45:00",
-            "date": "27/12",
-            "blv": "Tèo",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2db20c13378499934716cc_813c6023_20261227.png?v=813c6023",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-0971528128",
-          "name": "Standard Liege vs Saint Gilloise | 02:45 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0971528128",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-0971528128",
-                  "name": "Standard Liege vs Saint Gilloise",
-                  "streams": [
-                    {
-                      "id": "st-0971528128",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-3b141230e5",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798299905_hd/1798299905_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Bỉ",
-            "team_a": "Standard Liege",
-            "team_b": "Saint Gilloise",
-            "logo_a": "https://images.keovip88.net/images/teams/standard-liege.png",
-            "logo_b": "https://images.keovip88.net/images/teams/saint-gilloise.png",
-            "time": "02:45:00",
-            "date": "27/12",
-            "blv": "Ngọng",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2db20c13378499934716c3_7dfefcd5_20261227.png?v=7dfefcd5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-1744bb72cf",
-          "name": "Newcastle United vs Manchester City | 03:00 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1744bb72cf",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-1744bb72cf",
-                  "name": "Newcastle United vs Manchester City",
-                  "streams": [
-                    {
-                      "id": "st-1744bb72cf",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c21581356e",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798299992_hd/1798299992_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-bbbbc2b899",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": false,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798300019_hd/1798300019_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Newcastle United",
-            "team_b": "Manchester City",
-            "logo_a": "https://images.keovip88.net/images/teams/newcastle-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/manchester-city.png",
-            "time": "03:00:00",
-            "date": "27/12",
-            "blv": "Ben, Súp",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2db20c13378499934716d9_ae922b9f_20261227.png?v=ae922b9f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-a249aabb84",
           "name": "Melbourne City vs Auckland FC | 14:00 27/12",
@@ -486,14 +92,14 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-c7b6875dfb",
-          "name": "Washington Wizards vs Portland Trail Blazers | 01:00 27/12",
+          "id": "gv-3d91c8e9b5",
+          "name": "Atlanta Hawks vs Charlotte Hornets | 03:30 27/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -503,78 +109,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c7b6875dfb",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c7b6875dfb",
-                  "name": "Washington Wizards vs Portland Trail Blazers",
-                  "streams": [
-                    {
-                      "id": "st-c7b6875dfb",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fb46c683d9",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798300076_hd/1798300076_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Washington Wizards",
-            "team_b": "Portland Trail Blazers",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/f4a3bba0c74c9f2b90bc5861ec26e3c7.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/ea86671a348a3277fa075840258d8bc7.png",
-            "time": "01:00:00",
-            "date": "27/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/34648271_edbc7abf_20261227.png?v=edbc7abf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-3d91c8e9b5",
-          "name": "Atlanta Hawks vs Charlotte Hornets | 03:30 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -623,7 +157,7 @@
             "time": "03:30:00",
             "date": "27/12",
             "blv": "Nem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -643,10 +177,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -695,7 +229,7 @@
             "time": "05:00:00",
             "date": "27/12",
             "blv": "Cận",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2025,7 +1559,7 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2038,10 +1572,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2090,7 +1624,7 @@
             "time": "04:30:00",
             "date": "27/12",
             "blv": "Riko",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "rugby"
           },
           "image": {
@@ -2175,78 +1709,6 @@
           }
         },
         {
-          "id": "gv-c289e2c555",
-          "name": "Washington Commanders vs Minnesota Vikings | 08:00 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c289e2c555",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-c289e2c555",
-                  "name": "Washington Commanders vs Minnesota Vikings",
-                  "streams": [
-                    {
-                      "id": "st-c289e2c555",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4ecd46e9dd",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798184536_hd/1798184536_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "NFL",
-            "team_a": "Washington Commanders",
-            "team_b": "Minnesota Vikings",
-            "logo_a": "https://static.flashscore.com/res/image/data/KbmUMPg5-tbPaYDWc.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/biIGYHdM-lKpbmRGS.png",
-            "time": "08:00:00",
-            "date": "27/12",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/r7vlh3ao4lav_b08ee03e_20261227.png?v=b08ee03e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "gv-0a93298028",
           "name": "Columbus Blue Jackets vs Washington Capitals | 08:00 27/12",
           "type": "single",
@@ -2314,6 +1776,78 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/ysjgvko64qgp_ef2c1011_20261227.png?v=ef2c1011",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-c289e2c555",
+          "name": "Washington Commanders vs Minnesota Vikings | 08:00 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c289e2c555",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c289e2c555",
+                  "name": "Washington Commanders vs Minnesota Vikings",
+                  "streams": [
+                    {
+                      "id": "st-c289e2c555",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4ecd46e9dd",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798184536_hd/1798184536_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Washington Commanders",
+            "team_b": "Minnesota Vikings",
+            "logo_a": "https://static.flashscore.com/res/image/data/KbmUMPg5-tbPaYDWc.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/biIGYHdM-lKpbmRGS.png",
+            "time": "08:00:00",
+            "date": "27/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/r7vlh3ao4lav_b08ee03e_20261227.png?v=b08ee03e",
             "width": 1600,
             "height": 1200
           }
