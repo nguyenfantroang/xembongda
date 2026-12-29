@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-509f692e7e",
-          "name": "FC Porto vs CD Nacional | 03:45 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-509f692e7e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-509f692e7e",
-                  "name": "FC Porto vs CD Nacional",
-                  "streams": [
-                    {
-                      "id": "st-509f692e7e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-847bed2767",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798482952_hd/1798482952_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Bồ Đào Nha",
-            "team_a": "FC Porto",
-            "team_b": "CD Nacional",
-            "logo_a": "https://images.keovip88.net/images/teams/fc-porto.png",
-            "logo_b": "https://images.keovip88.net/images/teams/nacional-da-madeira.png",
-            "time": "03:45:00",
-            "date": "29/12",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2db2121337849993471ce3_ad80e4a0_20261229.png?v=ad80e4a0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-ba825f1c31",
-          "name": "Botafogo vs Bahia | 07:00 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ba825f1c31",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ba825f1c31",
-                  "name": "Botafogo vs Bahia",
-                  "streams": [
-                    {
-                      "id": "st-ba825f1c31",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-01091fa024",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798450139_hd/1798450139_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Brazil",
-            "team_a": "Botafogo",
-            "team_b": "Bahia",
-            "logo_a": "https://static.flashscore.com/res/image/data/jBDSUABr-ldMpXQG1.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/f5V5z1Cr-dKUmd286.png",
-            "time": "07:00:00",
-            "date": "29/12",
-            "blv": "Hấu",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/o9wi7taysetq_1b88c4b6_20261229.png?v=1b88c4b6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-43ae0f354c",
           "name": "Melbourne Victory FC vs Wellington Phoenix | 15:45 29/12",
@@ -1172,83 +1028,11 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-cb0fd8ae7e",
-          "name": "Toronto Raptors vs New Orleans Pelicans | 07:30 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-cb0fd8ae7e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-cb0fd8ae7e",
-                  "name": "Toronto Raptors vs New Orleans Pelicans",
-                  "streams": [
-                    {
-                      "id": "st-cb0fd8ae7e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-92b7207cd5",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798450222_hd/1798450222_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Toronto Raptors",
-            "team_b": "New Orleans Pelicans",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/3f61db02c20eb73e5f27948b3122f2fb.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png",
-            "time": "07:30:00",
-            "date": "29/12",
-            "blv": "Nem",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/34748272_85463198_20261229.png?v=85463198",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-7b4b7041b0",
           "name": "Boston Celtics vs Cleveland Cavaliers | 08:00 29/12",
@@ -1257,10 +1041,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1309,7 +1093,7 @@
             "time": "08:00:00",
             "date": "29/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1329,10 +1113,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1381,7 +1165,7 @@
             "time": "09:00:00",
             "date": "29/12",
             "blv": "Cận",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1401,10 +1185,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1453,7 +1237,7 @@
             "time": "10:30:00",
             "date": "29/12",
             "blv": "Vịt",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2773,15 +2557,15 @@
       ]
     },
     {
-      "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật (1 LIVE)",
+      "id": "cate_esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-13d585e781",
-          "name": "Giải vô địch phi tiêu thế giới PDC 2027 Round 3 Day 2 Evening vs Giải vô địch phi tiêu thế giới PDC 2027 Round 3 Day 2 Evening | 02:15 29/12",
+          "id": "gv-376e17ec9a",
+          "name": "Los Angeles Kings vs Vancouver Canucks | 09:30 29/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2795,23 +2579,23 @@
           ],
           "sources": [
             {
-              "id": "src-13d585e781",
+              "id": "src-376e17ec9a",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-13d585e781",
-                  "name": "Giải vô địch phi tiêu thế giới PDC 2027 Round 3 Day 2 Evening vs Giải vô địch phi tiêu thế giới PDC 2027 Round 3 Day 2 Evening",
+                  "id": "ct-376e17ec9a",
+                  "name": "Los Angeles Kings vs Vancouver Canucks",
                   "streams": [
                     {
-                      "id": "st-13d585e781",
+                      "id": "st-376e17ec9a",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-69335a32ce",
-                          "name": "Nem",
+                          "id": "lnk-837907b36f",
+                          "name": "Ngu",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798444207_hd/1798444207_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798503277_hd/1798503277_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -2831,29 +2615,29 @@
             }
           ],
           "org_metadata": {
-            "league": "PDC",
-            "team_a": "Giải vô địch phi tiêu thế giới PDC 2027 Round 3 Day 2 Evening",
-            "team_b": "Giải vô địch phi tiêu thế giới PDC 2027 Round 3 Day 2 Evening",
-            "logo_a": "https://www.winwinshop88.com/wp-content/uploads/2022/06/bang-phong-phi-tieu-nam-cham-chuyen-nghiep.jpg",
-            "logo_b": "https://hanglahangdoc.com/wp-content/uploads/2026/08/luat-phong-phi-tieu-chuan-quoc-te-1.jpg",
-            "time": "02:15:00",
+            "league": "NHL",
+            "team_a": "Los Angeles Kings",
+            "team_b": "Vancouver Canucks",
+            "logo_a": "https://static.flashscore.com/res/image/data/Kl6wcHYA-Iih2qL9f.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/dAqcJsxS-lKtjafx1.png",
+            "time": "09:30:00",
             "date": "29/12",
-            "blv": "Nem",
+            "blv": "Ngu",
             "is_live": true,
-            "cate_type": "vothuat"
+            "cate_type": "esport"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/sjzx7cft438g_6589e244_20261229.png?v=6589e244",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/nbltxar72nmm_150fb7c3_20261229.png?v=150fb7c3",
             "width": 1600,
             "height": 1200
           }
         },
         {
-          "id": "gv-94829bc0d0",
-          "name": "K-1 WORLD MAX 2026 – FINAL 8 vs MAX 2026 – FINAL 8 | 11:00 29/12",
+          "id": "gv-762a777e66",
+          "name": "5star vs Lynn Vision | 10:00 29/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -2863,6 +2647,159 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-762a777e66",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-762a777e66",
+                  "name": "5star vs Lynn Vision",
+                  "streams": [
+                    {
+                      "id": "st-762a777e66",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7db89631cf",
+                          "name": "Mickey",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798503052_hd/1798503052_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "CS2-MaceMedia VOID Masters 2026",
+            "team_a": "5star",
+            "team_b": "Lynn Vision",
+            "logo_a": "https://img-cdn.hltv.org/teamlogo/pBTqJCv1AfJpZWmYUgNmRW.png?ixlib=java-2.1.0&w=100&s=87bde8028ec602ef1cee10d4b386ced9",
+            "logo_b": "https://img-cdn.hltv.org/teamlogo/DPcHT21uWwK1hDD_3txlL9.png?ixlib=java-2.1.0&w=100&s=1529ee0026d4e588254fbcd85037eeff",
+            "time": "10:00:00",
+            "date": "29/12",
+            "blv": "Mickey",
+            "is_live": false,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/ix31agyt1edy_ab07a9db_20261229.png?v=ab07a9db",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-dce90cfe1b",
+          "name": "Morningstar vs WXM | 12:00 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-dce90cfe1b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-dce90cfe1b",
+                  "name": "Morningstar vs WXM",
+                  "streams": [
+                    {
+                      "id": "st-dce90cfe1b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a52e70a30b",
+                          "name": "Mickey",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798503119_hd/1798503119_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "CS2-MaceMedia VOID Masters 2026",
+            "team_a": "Morningstar",
+            "team_b": "WXM",
+            "logo_a": "https://img-cdn.hltv.org/teamlogo/fSc8yuspcMAlV0G-AYk6sH.png?ixlib=java-2.1.0&w=100&s=c5a6d22029d52da24e997a62af7ac75a",
+            "logo_b": "https://img-cdn.hltv.org/teamlogo/VI0OcS7JDuS-lWRk5n8568.png?ixlib=java-2.1.0&w=100&s=5a4dcfcb149057a862070df009b96cdd",
+            "time": "12:00:00",
+            "date": "29/12",
+            "blv": "Mickey",
+            "is_live": false,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/8lh9ejt9sjuv_4dc81fec_20261229.png?v=4dc81fec",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_vothuat",
+      "name": "🥊 Võ Thuật (1 LIVE)",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-94829bc0d0",
+          "name": "K-1 WORLD MAX 2026 – FINAL 8 vs MAX 2026 – FINAL 8 | 11:00 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2911,7 +2848,7 @@
             "time": "11:00:00",
             "date": "29/12",
             "blv": "Cầy",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "vothuat"
           },
           "image": {
@@ -3149,8 +3086,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-3dd9a726fc",
-          "name": "Army Black Knights vs Virginia Tech Hokies | 02:00 29/12",
+          "id": "gv-2918923972",
+          "name": "New York Giants vs Detroit Lions | 08:15 29/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -3164,23 +3101,23 @@
           ],
           "sources": [
             {
-              "id": "src-3dd9a726fc",
+              "id": "src-2918923972",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-3dd9a726fc",
-                  "name": "Army Black Knights vs Virginia Tech Hokies",
+                  "id": "ct-2918923972",
+                  "name": "New York Giants vs Detroit Lions",
                   "streams": [
                     {
-                      "id": "st-3dd9a726fc",
+                      "id": "st-2918923972",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-efe29f6eef",
+                          "id": "lnk-a5aac4513e",
                           "name": "Riko",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798472747_hd/1798472747_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798503211_hd/1798503211_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -3200,12 +3137,12 @@
             }
           ],
           "org_metadata": {
-            "league": "NCAA - Military Bowl",
-            "team_a": "Army Black Knights",
-            "team_b": "Virginia Tech Hokies",
-            "logo_a": "https://static.flashscore.com/res/image/data/GrzSIHf5-lrmBkyL7.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/4v7llwcM-vwai7dK9.png",
-            "time": "02:00:00",
+            "league": "NFL",
+            "team_a": "New York Giants",
+            "team_b": "Detroit Lions",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/CWCa7SI5xq9aS3NP2Gbl9A_96x96.png",
+            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/0vpUGyYGKQ3ILA3rTI-sEA_96x96.png",
+            "time": "08:15:00",
             "date": "29/12",
             "blv": "Riko",
             "is_live": true,
@@ -3215,7 +3152,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/1l0i9phwgi5e_18823397_20261229.png?v=18823397",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/yvai793yxvuz_96f67580_20261229.png?v=96f67580",
             "width": 1600,
             "height": 1200
           }
