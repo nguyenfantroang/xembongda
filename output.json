@@ -11,86 +11,14 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-3621664894",
-          "name": "Derby County vs Sheffield United | 02:45 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3621664894",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-3621664894",
-                  "name": "Derby County vs Sheffield United",
-                  "streams": [
-                    {
-                      "id": "st-3621664894",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-a40cec7fe4",
-                          "name": "Trĩ",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798474727_hd/1798474727_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng Nhất Anh",
-            "team_a": "Derby County",
-            "team_b": "Sheffield United",
-            "logo_a": "https://images.keovip88.net/images/teams/derby-county.png",
-            "logo_b": "https://images.keovip88.net/images/teams/sheffield-united.png",
-            "time": "02:45:00",
-            "date": "30/12",
-            "blv": "Trĩ",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b29bd9913378499931c8777_23bc960a_20261230.png?v=23bc960a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-ac695c08c3",
-          "name": "Tottenham Hotspur vs Brighton   Hove Albion | 02:30 30/12",
+          "id": "gv-c8667937a0",
+          "name": "Avotthava PK vs Ratchaburi FC | 15:00 30/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -104,23 +32,23 @@
           ],
           "sources": [
             {
-              "id": "src-ac695c08c3",
+              "id": "src-c8667937a0",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-ac695c08c3",
-                  "name": "Tottenham Hotspur vs Brighton   Hove Albion",
+                  "id": "ct-c8667937a0",
+                  "name": "Avotthava PK vs Ratchaburi FC",
                   "streams": [
                     {
-                      "id": "st-ac695c08c3",
+                      "id": "st-c8667937a0",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-07aaf1cf65",
-                          "name": "Mason + Mù",
+                          "id": "lnk-5a54d76108",
+                          "name": "Tèo",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798474407_hd/1798474407_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798578253_hd/1798578253_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -140,14 +68,14 @@
             }
           ],
           "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Tottenham Hotspur",
-            "team_b": "Brighton   Hove Albion",
-            "logo_a": "https://images.keovip88.net/images/teams/tottenham-hotspur.png",
-            "logo_b": "https://images.keovip88.net/images/teams/brighton-hove-albion.png",
-            "time": "02:30:00",
+            "league": "Thái Lan League Cup",
+            "team_a": "Avotthava PK",
+            "team_b": "Ratchaburi FC",
+            "logo_a": "https://images.keovip88.net/images/teams/bg-pathum-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/ratchaburi-fc.png",
+            "time": "15:00:00",
             "date": "30/12",
-            "blv": "Mason + Mù",
+            "blv": "Tèo",
             "is_live": false,
             "cate_type": "football"
           },
@@ -155,223 +83,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b29bd9913378499931c876b_2616ad84_20261230.png?v=2616ad84",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-9c346717a2",
-          "name": "Hull City vs Leeds United | 02:30 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9c346717a2",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-9c346717a2",
-                  "name": "Hull City vs Leeds United",
-                  "streams": [
-                    {
-                      "id": "st-9c346717a2",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fc4ae7d3be",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798474628_hd/1798474628_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Hull City",
-            "team_b": "Leeds United",
-            "logo_a": "https://images.keovip88.net/images/teams/hull-city.png",
-            "logo_b": "https://images.keovip88.net/images/teams/leeds-united.png",
-            "time": "02:30:00",
-            "date": "30/12",
-            "blv": "Súp",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b29bd9913378499931c8767_f47040dc_20261230.png?v=f47040dc",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-5516e296ad",
-          "name": "Bristol City vs Stoke City | 02:45 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5516e296ad",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-5516e296ad",
-                  "name": "Bristol City vs Stoke City",
-                  "streams": [
-                    {
-                      "id": "st-5516e296ad",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-de816ab3ff",
-                          "name": "Bee",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798474691_hd/1798474691_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng Nhất Anh",
-            "team_a": "Bristol City",
-            "team_b": "Stoke City",
-            "logo_a": "https://images.keovip88.net/images/teams/bristol-city.png",
-            "logo_b": "https://images.keovip88.net/images/teams/stoke-city.png",
-            "time": "02:45:00",
-            "date": "30/12",
-            "blv": "Bee",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b29bd9913378499931c876f_3f1839ce_20261230.png?v=3f1839ce",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-82b5b2928c",
-          "name": "Everton vs Manchester City | 03:15 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-82b5b2928c",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-82b5b2928c",
-                  "name": "Everton vs Manchester City",
-                  "streams": [
-                    {
-                      "id": "st-82b5b2928c",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-d9a47fb3aa",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798474759_hd/1798474759_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Everton",
-            "team_b": "Manchester City",
-            "logo_a": "https://images.keovip88.net/images/teams/everton.png",
-            "logo_b": "https://images.keovip88.net/images/teams/manchester-city.png",
-            "time": "03:15:00",
-            "date": "30/12",
-            "blv": "Ben",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b29bd9913378499931c8826_b5266b9f_20261230.png?v=b5266b9f",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b31a6a51337849993a63f82_6e029702_20261230.png?v=6e029702",
             "width": 1600,
             "height": 1200
           }
@@ -879,19 +591,523 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-0a82ba1b9c",
+          "name": "Coventry vs Brentford | 02:30 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0a82ba1b9c",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-0a82ba1b9c",
+                  "name": "Coventry vs Brentford",
+                  "streams": [
+                    {
+                      "id": "st-0a82ba1b9c",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-305b754f40",
+                          "name": "Trĩ",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798476842_hd/1798476842_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Coventry",
+            "team_b": "Brentford",
+            "logo_a": "https://images.keovip88.net/images/teams/coventry-city.png",
+            "logo_b": "https://images.keovip88.net/images/teams/brentford.png",
+            "time": "02:30:00",
+            "date": "31/12",
+            "blv": "Trĩ",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2b0f0c1337849993d2ec0f_ca27dd78_20261230.png?v=ca27dd78",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-aa65e308d7",
+          "name": "Crystal Palace vs AFC Bournemouth | 02:30 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-aa65e308d7",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-aa65e308d7",
+                  "name": "Crystal Palace vs AFC Bournemouth",
+                  "streams": [
+                    {
+                      "id": "st-aa65e308d7",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-9209b85722",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798476881_hd/1798476881_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Crystal Palace",
+            "team_b": "AFC Bournemouth",
+            "logo_a": "https://images.keovip88.net/images/teams/crystal-palace.png",
+            "logo_b": "https://images.keovip88.net/images/teams/afc-bournemouth.png",
+            "time": "02:30:00",
+            "date": "31/12",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2b0f0c1337849993d2ec17_7764f08c_20261230.png?v=7764f08c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-402eaa4de7",
+          "name": "Fulham vs Arsenal | 02:30 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-402eaa4de7",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-402eaa4de7",
+                  "name": "Fulham vs Arsenal",
+                  "streams": [
+                    {
+                      "id": "st-402eaa4de7",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-1781344dc1",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798476923_hd/1798476923_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Fulham",
+            "team_b": "Arsenal",
+            "logo_a": "https://images.keovip88.net/images/teams/fulham.png",
+            "logo_b": "https://images.keovip88.net/images/teams/arsenal.png",
+            "time": "02:30:00",
+            "date": "31/12",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2b0f0c1337849993d2ec1b_a038f5b8_20261230.png?v=a038f5b8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-4d72965461",
+          "name": "Newcastle United vs Nottingham Forest | 02:30 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4d72965461",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-4d72965461",
+                  "name": "Newcastle United vs Nottingham Forest",
+                  "streams": [
+                    {
+                      "id": "st-4d72965461",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6fdef55a7f",
+                          "name": "Mù",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798478139_hd/1798478139_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Newcastle United",
+            "team_b": "Nottingham Forest",
+            "logo_a": "https://images.keovip88.net/images/teams/newcastle-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/nottingham-forest.png",
+            "time": "02:30:00",
+            "date": "31/12",
+            "blv": "Mù",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2b0f0c1337849993d2ec2a_bbc0224f_20261230.png?v=bbc0224f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-c5f1208de8",
+          "name": "Manchester United vs Sunderland | 02:30 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c5f1208de8",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-c5f1208de8",
+                  "name": "Manchester United vs Sunderland",
+                  "streams": [
+                    {
+                      "id": "st-c5f1208de8",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-fce1b60194",
+                          "name": "Off Fan MU: Hấu + Bee",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798478415_hd/1798478415_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Manchester United",
+            "team_b": "Sunderland",
+            "logo_a": "https://images.keovip88.net/images/teams/manchester-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/sunderland-afc.png",
+            "time": "02:30:00",
+            "date": "31/12",
+            "blv": "Off Fan MU: Hấu + Bee",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6ab1e59ae5e6975d550f0727_a9f4948e_20261230.png?v=a9f4948e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-51ba66a26f",
+          "name": "Ipswich vs Chelsea FC | 03:15 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-51ba66a26f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-51ba66a26f",
+                  "name": "Ipswich vs Chelsea FC",
+                  "streams": [
+                    {
+                      "id": "st-51ba66a26f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-f938c26865",
+                          "name": "Chồn",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798478037_hd/1798478037_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Ipswich",
+            "team_b": "Chelsea FC",
+            "logo_a": "https://images.keovip88.net/images/teams/ipswich-town.png",
+            "logo_b": "https://images.keovip88.net/images/teams/chelsea.png",
+            "time": "03:15:00",
+            "date": "31/12",
+            "blv": "Chồn",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6ab1e59ae5e6975d550f0726_f94064cc_20261230.png?v=f94064cc",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-dc0573c005",
+          "name": "Aston Villa vs Liverpool | 03:15 31/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-dc0573c005",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-dc0573c005",
+                  "name": "Aston Villa vs Liverpool",
+                  "streams": [
+                    {
+                      "id": "st-dc0573c005",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-471409d392",
+                          "name": "Súp vs Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798478786_hd/1798478786_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Aston Villa",
+            "team_b": "Liverpool",
+            "logo_a": "https://images.keovip88.net/images/teams/aston-villa.png",
+            "logo_b": "https://images.keovip88.net/images/teams/liverpool.png",
+            "time": "03:15:00",
+            "date": "31/12",
+            "blv": "Súp vs Mason",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2b0f0c1337849993d2ec5a_ffa07686_20261230.png?v=ffa07686",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ (6 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-ea5b9a9b90",
-          "name": "Fenerbahce Ulker vs Panathinaikos | 00:45 30/12",
+          "id": "gv-1eb44a211b",
+          "name": "Atlanta Hawks vs Chicago Bulls | 07:00 30/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -901,222 +1117,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ea5b9a9b90",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-ea5b9a9b90",
-                  "name": "Fenerbahce Ulker vs Panathinaikos",
-                  "streams": [
-                    {
-                      "id": "st-ea5b9a9b90",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-9070e9caff",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798474799_hd/1798474799_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "EuroLeague",
-            "team_a": "Fenerbahce Ulker",
-            "team_b": "Panathinaikos",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ad2880c512e15870ba354e89f5809541.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/81bfed8510a92e9b85ca73ef13f5e97a.png",
-            "time": "00:45:00",
-            "date": "30/12",
-            "blv": "Chồn",
-            "is_live": true,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/28903279_5338dd83_20261230.png?v=5338dd83",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-b293bc6360",
-          "name": "Saski Baskonia vs Pamesa Valencia | 02:30 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b293bc6360",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-b293bc6360",
-                  "name": "Saski Baskonia vs Pamesa Valencia",
-                  "streams": [
-                    {
-                      "id": "st-b293bc6360",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-fc2a40e901",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1797941306_hd/1797941306_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "EuroLeague",
-            "team_a": "Saski Baskonia",
-            "team_b": "Pamesa Valencia",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/40ff02342689917a4e3a1f46343068cc.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/3145cb770be61ddcc64193ceeb423a83.png",
-            "time": "02:30:00",
-            "date": "30/12",
-            "blv": "Chồn",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/10013273_9bc123b1_20261230.png?v=9bc123b1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-138a910ea5",
-          "name": "Real Madrid Teka vs Dubai | 03:00 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-138a910ea5",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-138a910ea5",
-                  "name": "Real Madrid Teka vs Dubai",
-                  "streams": [
-                    {
-                      "id": "st-138a910ea5",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-54d4039dd5",
-                          "name": "Chồn",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798475945_hd/1798475945_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "EuroLeague",
-            "team_a": "Real Madrid Teka",
-            "team_b": "Dubai",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/baacc764f89f2ce4c22b48768946ca5a.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/38e7f6ed6a1053e25c1f5d60fbf563b2.png",
-            "time": "03:00:00",
-            "date": "30/12",
-            "blv": "Chồn",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/12013275_2a8d9c0d_20261230.png?v=2a8d9c0d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-1eb44a211b",
-          "name": "Atlanta Hawks vs Chicago Bulls | 07:00 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -1165,7 +1165,7 @@
             "time": "07:00:00",
             "date": "30/12",
             "blv": "Chồn",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1185,10 +1185,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1237,7 +1237,7 @@
             "time": "07:00:00",
             "date": "30/12",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1257,10 +1257,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1309,7 +1309,7 @@
             "time": "07:00:00",
             "date": "30/12",
             "blv": "Nem",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1329,10 +1329,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1381,7 +1381,7 @@
             "time": "08:00:00",
             "date": "30/12",
             "blv": "Cầy",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1401,10 +1401,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1453,7 +1453,7 @@
             "time": "08:00:00",
             "date": "30/12",
             "blv": "Vịt",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1473,10 +1473,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1525,7 +1525,7 @@
             "time": "08:00:00",
             "date": "30/12",
             "blv": "Riko",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2495,83 +2495,11 @@
     },
     {
       "id": "cate_vothuat",
-      "name": "🥊 Võ Thuật (1 LIVE)",
+      "name": "🥊 Võ Thuật",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-dbb9a4a592",
-          "name": "Giải vô địch phi tiêu thế giới PDC 2027 Round 3 Day 3 Evening vs Giải vô địch phi tiêu thế giới PDC 2027 Round 3 Day 3 Evening | 02:15 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-dbb9a4a592",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-dbb9a4a592",
-                  "name": "Giải vô địch phi tiêu thế giới PDC 2027 Round 3 Day 3 Evening vs Giải vô địch phi tiêu thế giới PDC 2027 Round 3 Day 3 Evening",
-                  "streams": [
-                    {
-                      "id": "st-dbb9a4a592",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7e561c218d",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798476097_hd/1798476097_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "PDC",
-            "team_a": "Giải vô địch phi tiêu thế giới PDC 2027 Round 3 Day 3 Evening",
-            "team_b": "Giải vô địch phi tiêu thế giới PDC 2027 Round 3 Day 3 Evening",
-            "logo_a": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC5aYLBXlESWJAfiOFOiFqPUm6irB6H2-hZaKQPkmWn8hjNILcO9Ba6u_5&s=10",
-            "logo_b": "https://hanglahangdoc.com/wp-content/uploads/2026/08/luat-phong-phi-tieu-chuan-quoc-te-1.jpg",
-            "time": "02:15:00",
-            "date": "30/12",
-            "blv": "Nem",
-            "is_live": true,
-            "cate_type": "vothuat"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/vitcoz55gx0a_45b448a0_20261230.png?v=45b448a0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-0f078842a2",
           "name": "Giải vô địch phi tiêu thế giới PDC 2027 vs Giải vô địch phi tiêu thế giới PDC 2027 | 02:15 31/12",
@@ -2720,7 +2648,7 @@
     },
     {
       "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
+      "name": "🏅 Thể Thao (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2733,10 +2661,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2785,7 +2713,7 @@
             "time": "08:00:00",
             "date": "30/12",
             "blv": "Cận",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "rugby"
           },
           "image": {
