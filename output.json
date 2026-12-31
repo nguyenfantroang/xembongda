@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-5b420f8466",
-          "name": "Al Ittihad Jeddah vs Al-Taawon | 00:00 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5b420f8466",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-5b420f8466",
-                  "name": "Al Ittihad Jeddah vs Al-Taawon",
-                  "streams": [
-                    {
-                      "id": "st-5b420f8466",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-02b2a560e5",
-                          "name": "Súp",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798725863_hd/1798725863_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Ả Rập Xê Út",
-            "team_a": "Al Ittihad Jeddah",
-            "team_b": "Al-Taawon",
-            "logo_a": "https://images.keovip88.net/images/teams/al-ittihad.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-taawoun.png",
-            "time": "00:00:00",
-            "date": "01/01",
-            "blv": "Súp",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b10b13c24d46db870360941_bb57466d_20270101.png?v=bb57466d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-eedde67fa3",
-          "name": "Al Kholood vs Al-Hazm | 22:10 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-eedde67fa3",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-eedde67fa3",
-                  "name": "Al Kholood vs Al-Hazm",
-                  "streams": [
-                    {
-                      "id": "st-eedde67fa3",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ab959f72d4",
-                          "name": "Hấu",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798690761_hd/1798690761_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "VĐQG Ả Rập Xê Út",
-            "team_a": "Al Kholood",
-            "team_b": "Al-Hazm",
-            "logo_a": "https://images.keovip88.net/images/teams/al-kholood.png",
-            "logo_b": "https://images.keovip88.net/images/teams/al-hazm.png",
-            "time": "22:10:00",
-            "date": "31/12",
-            "blv": "Hấu",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b10b13c24d46db870360945_83f7657b_20270101.png?v=83f7657b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-009912d2a7",
           "name": "Millwall vs Wolves | 19:30 01/01",
@@ -663,160 +519,160 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "gv-60c5886061",
+          "name": "Burnley vs Sheffield United | 00:30 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-60c5886061",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-60c5886061",
+                  "name": "Burnley vs Sheffield United",
+                  "streams": [
+                    {
+                      "id": "st-60c5886061",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7c1d259bdb",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686131_hd/1798686131_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hạng Nhất Anh",
+            "team_a": "Burnley",
+            "team_b": "Sheffield United",
+            "logo_a": "https://images.keovip88.net/images/teams/burnley.png",
+            "logo_b": "https://images.keovip88.net/images/teams/sheffield-united.png",
+            "time": "00:30:00",
+            "date": "02/01",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2db21c13378499934725df_cd2abd1c_20270101.png?v=cd2abd1c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-3efaf238d4",
+          "name": "Leeds United vs Everton | 03:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3efaf238d4",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-3efaf238d4",
+                  "name": "Leeds United vs Everton",
+                  "streams": [
+                    {
+                      "id": "st-3efaf238d4",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-4bd5e5e818",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686157_hd/1798686157_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ngoại hạng Anh",
+            "team_a": "Leeds United",
+            "team_b": "Everton",
+            "logo_a": "https://images.keovip88.net/images/teams/leeds-united.png",
+            "logo_b": "https://images.keovip88.net/images/teams/everton.png",
+            "time": "03:00:00",
+            "date": "02/01",
+            "blv": "Mason",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2db21c13378499934725e3_134e6a09_20270101.png?v=134e6a09",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
+      "name": "🏀 Bóng Rổ (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-d505b96138",
-          "name": "Charlotte Hornets vs San Antonio Spurs | 01:00 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d505b96138",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-d505b96138",
-                  "name": "Charlotte Hornets vs San Antonio Spurs",
-                  "streams": [
-                    {
-                      "id": "st-d505b96138",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-ad63e951df",
-                          "name": "Ben",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798685861_hd/1798685861_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Charlotte Hornets",
-            "team_b": "San Antonio Spurs",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/9e28959b5af233b67c389787d2886c84.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/908efbb5ed053f61540cca47cc36e7ec.png",
-            "time": "01:00:00",
-            "date": "01/01",
-            "blv": "Ben",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/32848271_02bd9f5b_20270101.png?v=02bd9f5b",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-e9f23bd76e",
-          "name": "Indiana Pacers vs Orlando Magic | 03:00 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e9f23bd76e",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-e9f23bd76e",
-                  "name": "Indiana Pacers vs Orlando Magic",
-                  "streams": [
-                    {
-                      "id": "st-e9f23bd76e",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6195a58fb7",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798685904_hd/1798685904_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Indiana Pacers",
-            "team_b": "Orlando Magic",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/3a8c9a8a304f078913c60b52698ab585.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/2566b135b0e54971193a132bd8a1473c.png",
-            "time": "03:00:00",
-            "date": "01/01",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "basketball"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/33848272_2c5c53fb_20270101.png?v=2c5c53fb",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-b1e9c1d7e4",
           "name": "Minnesota Timberwolves vs Denver Nuggets | 04:00 01/01",
@@ -825,10 +681,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -877,7 +733,7 @@
             "time": "04:00:00",
             "date": "01/01",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
