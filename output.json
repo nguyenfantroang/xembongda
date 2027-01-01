@@ -17,6 +17,150 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "gv-515a8777cb",
+          "name": "Auckland FC vs Adelaide United FC | 11:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-515a8777cb",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-515a8777cb",
+                  "name": "Auckland FC vs Adelaide United FC",
+                  "streams": [
+                    {
+                      "id": "st-515a8777cb",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-211ed8869a",
+                          "name": "Súp",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760518_hd/1798760518_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Úc",
+            "team_a": "Auckland FC",
+            "team_b": "Adelaide United FC",
+            "logo_a": "https://images.keovip88.net/images/teams/auckland-fc.png",
+            "logo_b": "https://images.keovip88.net/images/teams/adelaide-united.png",
+            "time": "11:00:00",
+            "date": "01/01",
+            "blv": "Súp",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2c609213378499938ffcf3_2827dfbc_20270101.png?v=2827dfbc",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-7f116fdf93",
+          "name": "Kashima Antlers vs Gamba Osaka | 11:45 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7f116fdf93",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-7f116fdf93",
+                  "name": "Kashima Antlers vs Gamba Osaka",
+                  "streams": [
+                    {
+                      "id": "st-7f116fdf93",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-a686f69245",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760555_hd/1798760555_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Japan - Emperors Cup",
+            "team_a": "Kashima Antlers",
+            "team_b": "Gamba Osaka",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/uNmrpwD81EyvuuDOTK0cbA_96x96.png",
+            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/EIY4eXUN0FJHMBDBAN-Mvw_96x96.png",
+            "time": "11:45:00",
+            "date": "01/01",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/bhnsbsuolnvq_de2c5799_20270101.png?v=de2c5799",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-009912d2a7",
           "name": "Millwall vs Wolves | 19:30 01/01",
           "type": "single",
@@ -668,14 +812,14 @@
     },
     {
       "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ (1 LIVE)",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-b1e9c1d7e4",
-          "name": "Minnesota Timberwolves vs Denver Nuggets | 04:00 01/01",
+          "id": "gv-29c4c35f77",
+          "name": "New Orleans Pelicans vs Los Angeles Lakers | 08:00 01/01",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -689,23 +833,23 @@
           ],
           "sources": [
             {
-              "id": "src-b1e9c1d7e4",
+              "id": "src-29c4c35f77",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-b1e9c1d7e4",
-                  "name": "Minnesota Timberwolves vs Denver Nuggets",
+                  "id": "ct-29c4c35f77",
+                  "name": "New Orleans Pelicans vs Los Angeles Lakers",
                   "streams": [
                     {
-                      "id": "st-b1e9c1d7e4",
+                      "id": "st-29c4c35f77",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-59b138efde",
-                          "name": "Ben",
+                          "id": "lnk-d4ab634ff7",
+                          "name": "Cầy",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798685930_hd/1798685930_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760630_hd/1798760630_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -726,13 +870,13 @@
           ],
           "org_metadata": {
             "league": "National Basketball Association",
-            "team_a": "Minnesota Timberwolves",
-            "team_b": "Denver Nuggets",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e97782502546bad80da0347446a3a311.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/36f49ea85609f6b7b32d9fbcba105c2d.png",
-            "time": "04:00:00",
+            "team_a": "New Orleans Pelicans",
+            "team_b": "Los Angeles Lakers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/b745bb8171bc1a860d480067c1bb9b8f.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/935e553f4435030c604a4948c1e4d243.png",
+            "time": "08:00:00",
             "date": "01/01",
-            "blv": "Ben",
+            "blv": "Cầy",
             "is_live": true,
             "cate_type": "basketball"
           },
@@ -740,14 +884,158 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/37709272_3a8883bd_20270101.png?v=3a8883bd",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/39709274_b7792900_20270101.png?v=b7792900",
             "width": 1600,
             "height": 1200
           }
         },
         {
-          "id": "gv-406b8dee4a",
-          "name": "Sacramento Kings vs Brooklyn Nets | 06:00 01/01",
+          "id": "gv-6bdaf7e024",
+          "name": "Oklahoma City Thunder vs Miami Heat | 08:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6bdaf7e024",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-6bdaf7e024",
+                  "name": "Oklahoma City Thunder vs Miami Heat",
+                  "streams": [
+                    {
+                      "id": "st-6bdaf7e024",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b1d120fb50",
+                          "name": "Trực Tiếp Nhà Đài",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798764854_hd/1798764854_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Oklahoma City Thunder",
+            "team_b": "Miami Heat",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/75c31ec2c28ab86f2f54563667653426.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png",
+            "time": "08:00:00",
+            "date": "01/01",
+            "blv": "Trực Tiếp Nhà Đài",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/20809276_336cd39e_20270101.png?v=336cd39e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-2523543312",
+          "name": "Phoenix Suns vs New York Knicks | 09:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2523543312",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-2523543312",
+                  "name": "Phoenix Suns vs New York Knicks",
+                  "streams": [
+                    {
+                      "id": "st-2523543312",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7531f4978c",
+                          "name": "Vịt",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760651_hd/1798760651_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "National Basketball Association",
+            "team_a": "Phoenix Suns",
+            "team_b": "New York Knicks",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/6a6855785a58edb23c76c99ed6601a33.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c34850b658b2b7735d3bf51912e01bd1.png",
+            "time": "09:00:00",
+            "date": "01/01",
+            "blv": "Vịt",
+            "is_live": true,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/21809277_956ac2ed_20270101.png?v=956ac2ed",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-292dbd0afa",
+          "name": "Wonju Dongbu Promy vs Changwon LG Sakers | 12:00 01/01",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -761,23 +1049,23 @@
           ],
           "sources": [
             {
-              "id": "src-406b8dee4a",
+              "id": "src-292dbd0afa",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-406b8dee4a",
-                  "name": "Sacramento Kings vs Brooklyn Nets",
+                  "id": "ct-292dbd0afa",
+                  "name": "Wonju Dongbu Promy vs Changwon LG Sakers",
                   "streams": [
                     {
-                      "id": "st-406b8dee4a",
+                      "id": "st-292dbd0afa",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-ee049981ea",
-                          "name": "Vịt",
+                          "id": "lnk-0e3e399476",
+                          "name": "Cận",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798721615_hd/1798721615_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760672_hd/1798760672_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -797,14 +1085,14 @@
             }
           ],
           "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Sacramento Kings",
-            "team_b": "Brooklyn Nets",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/b7096093642227c698108ad872603a76.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/c01b5e6f6659dd42195e9db3aaef13b7.png",
-            "time": "06:00:00",
+            "league": "Korea Basketball League",
+            "team_a": "Wonju Dongbu Promy",
+            "team_b": "Changwon LG Sakers",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/ad13a8e4c726a65f277f7da7a19a4126.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/ccac4cdb678cc18454c6aecd42e321d6.png",
+            "time": "12:00:00",
             "date": "01/01",
-            "blv": "Vịt",
+            "blv": "Cận",
             "is_live": false,
             "cate_type": "basketball"
           },
@@ -812,7 +1100,79 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/38709273_4bdc3a00_20270101.png?v=4bdc3a00",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/37960372_eec235b1_20270101.png?v=eec235b1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-a21baa730b",
+          "name": "Ulsan Hyundai Mobis Phoebus vs Seoul SK Knights | 14:30 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a21baa730b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-a21baa730b",
+                  "name": "Ulsan Hyundai Mobis Phoebus vs Seoul SK Knights",
+                  "streams": [
+                    {
+                      "id": "st-a21baa730b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6863a4eb83",
+                          "name": "Điếc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760694_hd/1798760694_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Korea Basketball League",
+            "team_a": "Ulsan Hyundai Mobis Phoebus",
+            "team_b": "Seoul SK Knights",
+            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/e22caa597076764dd0d04b55d46f764e.png",
+            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/425cf7236b655f8922a9b53220d3d1b6.png",
+            "time": "14:30:00",
+            "date": "01/01",
+            "blv": "Điếc",
+            "is_live": false,
+            "cate_type": "basketball"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/38960373_142698fc_20270101.png?v=142698fc",
             "width": 1600,
             "height": 1200
           }
@@ -1475,6 +1835,78 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "gv-2edd8f3cdf",
+          "name": "GS Caltex Nữ vs SOOP SOOPers Nữ | 14:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2edd8f3cdf",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-2edd8f3cdf",
+                  "name": "GS Caltex Nữ vs SOOP SOOPers Nữ",
+                  "streams": [
+                    {
+                      "id": "st-2edd8f3cdf",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-394c21414e",
+                          "name": "Sún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760871_hd/1798760871_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Hàn Quốc Volleyball League Nữ",
+            "team_a": "GS Caltex Nữ",
+            "team_b": "SOOP SOOPers Nữ",
+            "logo_a": "https://static.flashscore.com/res/image/data/EXtx7sXg-EL2iNWK6.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/zaBfVVfM-jZFjtRuk.png",
+            "time": "14:00:00",
+            "date": "01/01",
+            "blv": "Sún",
+            "is_live": false,
+            "cate_type": "bongchuyen"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/5a1a2xfo4gq5_f99e604f_20270101.png?v=f99e604f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "gv-2cdf3a4f7e",
           "name": "Osaka Bluteon vs Hokkaido Yellow Stars | 15:05 03/01",
           "type": "single",
@@ -1550,11 +1982,83 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "gv-817bac2a75",
+          "name": "Rangers vs Stars | 09:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-817bac2a75",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-817bac2a75",
+                  "name": "Rangers vs Stars",
+                  "streams": [
+                    {
+                      "id": "st-817bac2a75",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-79dc8783e9",
+                          "name": "Ngu",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760810_hd/1798760810_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NHL",
+            "team_a": "Rangers",
+            "team_b": "Stars",
+            "logo_a": "https://static.flashscore.com/res/image/data/QB4GmWBr-nDR1Ewvl.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/zNemh2Xg-hQU6HNTr.png",
+            "time": "09:00:00",
+            "date": "01/01",
+            "blv": "Ngu",
+            "is_live": true,
+            "cate_type": "esport"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/y0h0145zihcg_ec27e719_20270101.png?v=ec27e719",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "gv-ec7197097e",
           "name": "Wild vs Penguins | 06:00 02/01",
@@ -2431,6 +2935,231 @@
       ]
     },
     {
+      "id": "cate_rugby",
+      "name": "🏅 Thể Thao (1 LIVE)",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-9b0a06085f",
+          "name": "Baltimore Ravens vs Cincinnati Bengals | 08:15 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9b0a06085f",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-9b0a06085f",
+                  "name": "Baltimore Ravens vs Cincinnati Bengals",
+                  "streams": [
+                    {
+                      "id": "st-9b0a06085f",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-32f6129c60",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798760746_hd/1798760746_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "NFL",
+            "team_a": "Baltimore Ravens",
+            "team_b": "Cincinnati Bengals",
+            "logo_a": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/4o4skCUO63LJdhtbyNbtCQ_96x96.png",
+            "logo_b": "https://ssl.gstatic.com/onebox/media/sports/logos/optimized/WCVajjIFMyLDIeGymbgJRg_96x96.png",
+            "time": "08:15:00",
+            "date": "01/01",
+            "blv": "Riko",
+            "is_live": true,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/377m5knpfuj0_fe54b89c_20270101.png?v=fe54b89c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-705f8ac30b",
+          "name": "Notre Dame Fighting Irish vs Iowa Hawkeyes | 23:50 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-705f8ac30b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-705f8ac30b",
+                  "name": "Notre Dame Fighting Irish vs Iowa Hawkeyes",
+                  "streams": [
+                    {
+                      "id": "st-705f8ac30b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-de023eab19",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686217_hd/1798686217_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Tứ Kết NCAA: ''Goodyear Cotton Bowl''",
+            "team_a": "Notre Dame Fighting Irish",
+            "team_b": "Iowa Hawkeyes",
+            "logo_a": "https://static.flashscore.com/res/image/data/AcFaZqAr-tnXVfe4U.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/CEiv5vyS-MuZGcxrk.png",
+            "time": "23:50:00",
+            "date": "01/01",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/yvgq5kp6pi9f_c21a4cce_20270101.png?v=c21a4cce",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-7abbfeb27b",
+          "name": "Georgia Bulldogs vs BYU Cougars | 04:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7abbfeb27b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-7abbfeb27b",
+                  "name": "Georgia Bulldogs vs BYU Cougars",
+                  "streams": [
+                    {
+                      "id": "st-7abbfeb27b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-6971c7c6b1",
+                          "name": "Riko",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686353_hd/1798686353_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Tứ Kết NCAA: ''The Peach Bowl''",
+            "team_a": "Georgia Bulldogs",
+            "team_b": "BYU Cougars",
+            "logo_a": "https://static.flashscore.com/res/image/data/2Z4WEQFG-vy4cOz7a.png",
+            "logo_b": "https://static.flashscore.com/res/image/data/bHobPyFa-bsWICHeI.png",
+            "time": "04:00:00",
+            "date": "02/01",
+            "blv": "Riko",
+            "is_live": false,
+            "cate_type": "rugby"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/pwrpl8orcz96_469ed217_20270101.png?v=469ed217",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
       "id": "cate_formula1",
       "name": "🏅 Thể Thao",
       "display": "vertical",
@@ -2577,159 +3306,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/72d83umxv111_fd781f24_20270101.png?v=fd781f24",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
-      "id": "cate_rugby",
-      "name": "🏅 Thể Thao",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-705f8ac30b",
-          "name": "Notre Dame Fighting Irish vs Iowa Hawkeyes | 23:50 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-705f8ac30b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-705f8ac30b",
-                  "name": "Notre Dame Fighting Irish vs Iowa Hawkeyes",
-                  "streams": [
-                    {
-                      "id": "st-705f8ac30b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-de023eab19",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686217_hd/1798686217_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Tứ Kết NCAA: ''Goodyear Cotton Bowl''",
-            "team_a": "Notre Dame Fighting Irish",
-            "team_b": "Iowa Hawkeyes",
-            "logo_a": "https://static.flashscore.com/res/image/data/AcFaZqAr-tnXVfe4U.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/CEiv5vyS-MuZGcxrk.png",
-            "time": "23:50:00",
-            "date": "01/01",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/yvgq5kp6pi9f_c21a4cce_20270101.png?v=c21a4cce",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7abbfeb27b",
-          "name": "Georgia Bulldogs vs BYU Cougars | 04:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7abbfeb27b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-7abbfeb27b",
-                  "name": "Georgia Bulldogs vs BYU Cougars",
-                  "streams": [
-                    {
-                      "id": "st-7abbfeb27b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-6971c7c6b1",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686353_hd/1798686353_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Tứ Kết NCAA: ''The Peach Bowl''",
-            "team_a": "Georgia Bulldogs",
-            "team_b": "BYU Cougars",
-            "logo_a": "https://static.flashscore.com/res/image/data/2Z4WEQFG-vy4cOz7a.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/bHobPyFa-bsWICHeI.png",
-            "time": "04:00:00",
-            "date": "02/01",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/pwrpl8orcz96_469ed217_20270101.png?v=469ed217",
             "width": 1600,
             "height": 1200
           }
