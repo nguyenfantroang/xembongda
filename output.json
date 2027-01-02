@@ -11,155 +11,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "gv-60c5886061",
-          "name": "Burnley vs Sheffield United | 00:30 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-60c5886061",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-60c5886061",
-                  "name": "Burnley vs Sheffield United",
-                  "streams": [
-                    {
-                      "id": "st-60c5886061",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7c1d259bdb",
-                          "name": "Ngọng",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686131_hd/1798686131_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Hạng Nhất Anh",
-            "team_a": "Burnley",
-            "team_b": "Sheffield United",
-            "logo_a": "https://images.keovip88.net/images/teams/burnley.png",
-            "logo_b": "https://images.keovip88.net/images/teams/sheffield-united.png",
-            "time": "00:30:00",
-            "date": "02/01",
-            "blv": "Ngọng",
-            "is_live": true,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2db21c13378499934725df_cd2abd1c_20270102.png?v=cd2abd1c",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-3efaf238d4",
-          "name": "Leeds United vs Everton | 03:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3efaf238d4",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-3efaf238d4",
-                  "name": "Leeds United vs Everton",
-                  "streams": [
-                    {
-                      "id": "st-3efaf238d4",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4bd5e5e818",
-                          "name": "Mason",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686157_hd/1798686157_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ngoại hạng Anh",
-            "team_a": "Leeds United",
-            "team_b": "Everton",
-            "logo_a": "https://images.keovip88.net/images/teams/leeds-united.png",
-            "logo_b": "https://images.keovip88.net/images/teams/everton.png",
-            "time": "03:00:00",
-            "date": "02/01",
-            "blv": "Mason",
-            "is_live": false,
-            "cate_type": "football"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2db21c13378499934725e3_134e6a09_20270102.png?v=134e6a09",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "gv-bf864427fa",
           "name": "Wellington Phoenix vs Newcastle Jets FC | 11:00 02/01",
@@ -1561,19 +1417,10 @@
             "width": 1600,
             "height": 1200
           }
-        }
-      ]
-    },
-    {
-      "id": "cate_basketball",
-      "name": "🏀 Bóng Rổ",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
+        },
         {
-          "id": "gv-d30501d54e",
-          "name": "Washington Wizards vs San Antonio Spurs | 05:00 02/01",
+          "id": "gv-879ad63a09",
+          "name": "Monza vs AC Milan | 02:45 03/01",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1587,23 +1434,23 @@
           ],
           "sources": [
             {
-              "id": "src-d30501d54e",
+              "id": "src-879ad63a09",
               "name": "GiovangTV",
               "contents": [
                 {
-                  "id": "ct-d30501d54e",
-                  "name": "Washington Wizards vs San Antonio Spurs",
+                  "id": "ct-879ad63a09",
+                  "name": "Monza vs AC Milan",
                   "streams": [
                     {
-                      "id": "st-d30501d54e",
+                      "id": "st-879ad63a09",
                       "name": "GV",
                       "stream_links": [
                         {
-                          "id": "lnk-3676500a8c",
-                          "name": "Cận",
+                          "id": "lnk-85b66bdbfe",
+                          "name": "Bee",
                           "type": "hls",
                           "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686182_hd/1798686182_hd@720p.m3u8",
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798784995_hd/1798784995_hd@720p.m3u8",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -1623,29 +1470,29 @@
             }
           ],
           "org_metadata": {
-            "league": "National Basketball Association",
-            "team_a": "Washington Wizards",
-            "team_b": "San Antonio Spurs",
-            "logo_a": "https://cdn.keobongvip.digital/images/basketball-teams/f4a3bba0c74c9f2b90bc5861ec26e3c7.png",
-            "logo_b": "https://cdn.keobongvip.digital/images/basketball-teams/908efbb5ed053f61540cca47cc36e7ec.png",
-            "time": "05:00:00",
-            "date": "02/01",
-            "blv": "Cận",
+            "league": "Seria A",
+            "team_a": "Monza",
+            "team_b": "AC Milan",
+            "logo_a": "https://images.keovip88.net/images/teams/monza.png",
+            "logo_b": "https://images.keovip88.net/images/teams/ac-milan.png",
+            "time": "02:45:00",
+            "date": "03/01",
+            "blv": "Bee",
             "is_live": false,
-            "cate_type": "basketball"
+            "cate_type": "football"
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/36848275_d655acd5_20270102.png?v=d655acd5",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2f039c1337849993031d58_bb7be0de_20270102.png?v=bb7be0de",
             "width": 1600,
             "height": 1200
           }
         },
         {
-          "id": "gv-4c39a95f27",
-          "name": "Toronto Raptors vs Los Angeles Clippers | 07:30 02/01",
+          "id": "gv-3bc1e57dd9",
+          "name": "Espanyol vs Barcelona | 03:00 03/01",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1655,6 +1502,231 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3bc1e57dd9",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-3bc1e57dd9",
+                  "name": "Espanyol vs Barcelona",
+                  "streams": [
+                    {
+                      "id": "st-3bc1e57dd9",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b1b200a91c",
+                          "name": "Mason",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798785050_hd/1798785050_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Espanyol",
+            "team_b": "Barcelona",
+            "logo_a": "https://images.keovip88.net/images/teams/rcd-espanyol.png",
+            "logo_b": "https://images.keovip88.net/images/teams/fc-barcelona.png",
+            "time": "03:00:00",
+            "date": "03/01",
+            "blv": "Mason",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2f039c1337849993031d5d_a7e8b6f3_20270102.png?v=a7e8b6f3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-2672fb6b1d",
+          "name": "AS Monaco vs Nice | 03:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-2672fb6b1d",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-2672fb6b1d",
+                  "name": "AS Monaco vs Nice",
+                  "streams": [
+                    {
+                      "id": "st-2672fb6b1d",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-b33663cb0e",
+                          "name": "Tèo",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798785024_hd/1798785024_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "AS Monaco",
+            "team_b": "Nice",
+            "logo_a": "https://images.keovip88.net/images/teams/monaco.png",
+            "logo_b": "https://images.keovip88.net/images/teams/nice.png",
+            "time": "03:00:00",
+            "date": "03/01",
+            "blv": "Tèo",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2f039c1337849993031d69_c9512b17_20270102.png?v=c9512b17",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "gv-284013d30b",
+          "name": "Sporting CP vs Santa Clara | 03:30 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-284013d30b",
+              "name": "GiovangTV",
+              "contents": [
+                {
+                  "id": "ct-284013d30b",
+                  "name": "Sporting CP vs Santa Clara",
+                  "streams": [
+                    {
+                      "id": "st-284013d30b",
+                      "name": "GV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-93cb394eb2",
+                          "name": "Ngọng",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798785076_hd/1798785076_hd@720p.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://giovang.store/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "VĐQG Bồ Đào Nha",
+            "team_a": "Sporting CP",
+            "team_b": "Santa Clara",
+            "logo_a": "https://images.keovip88.net/images/teams/sporting-cp.png",
+            "logo_b": "https://images.keovip88.net/images/teams/santa-clara.png",
+            "time": "03:30:00",
+            "date": "03/01",
+            "blv": "Ngọng",
+            "is_live": false,
+            "cate_type": "football"
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/6b2f039c1337849993031d89_24912bbb_20270102.png?v=24912bbb",
+            "width": 1600,
+            "height": 1200
+          }
+        }
+      ]
+    },
+    {
+      "id": "cate_basketball",
+      "name": "🏀 Bóng Rổ (3 LIVE)",
+      "display": "vertical",
+      "grid_number": 2,
+      "enable_detail": false,
+      "channels": [
+        {
+          "id": "gv-4c39a95f27",
+          "name": "Toronto Raptors vs Los Angeles Clippers | 07:30 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1703,7 +1775,7 @@
             "time": "07:30:00",
             "date": "02/01",
             "blv": "Cầy",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1723,10 +1795,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1775,7 +1847,7 @@
             "time": "07:30:00",
             "date": "02/01",
             "blv": "Điếc",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -1795,10 +1867,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -1847,7 +1919,7 @@
             "time": "08:00:00",
             "date": "02/01",
             "blv": "Ben",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "basketball"
           },
           "image": {
@@ -2736,7 +2808,7 @@
     },
     {
       "id": "cate_esport",
-      "name": "🎮 Esport",
+      "name": "🎮 Esport (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -2749,10 +2821,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -2801,7 +2873,7 @@
             "time": "06:00:00",
             "date": "02/01",
             "blv": "Fin",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "esport"
           },
           "image": {
@@ -3624,8 +3696,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "gv-705f8ac30b",
-          "name": "Notre Dame Fighting Irish vs Iowa Hawkeyes | 23:50 01/01",
+          "id": "gv-7abbfeb27b",
+          "name": "Georgia Bulldogs vs BYU Cougars | 04:00 02/01",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -3635,78 +3707,6 @@
               "position": "top-left",
               "color": "#00000080",
               "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-705f8ac30b",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-705f8ac30b",
-                  "name": "Notre Dame Fighting Irish vs Iowa Hawkeyes",
-                  "streams": [
-                    {
-                      "id": "st-705f8ac30b",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-de023eab19",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798686217_hd/1798686217_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Tứ Kết NCAA: ''Goodyear Cotton Bowl''",
-            "team_a": "Notre Dame Fighting Irish",
-            "team_b": "Iowa Hawkeyes",
-            "logo_a": "https://static.flashscore.com/res/image/data/AcFaZqAr-tnXVfe4U.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/CEiv5vyS-MuZGcxrk.png",
-            "time": "23:50:00",
-            "date": "01/01",
-            "blv": "Riko",
-            "is_live": true,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/yvgq5kp6pi9f_c21a4cce_20270102.png?v=c21a4cce",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-7abbfeb27b",
-          "name": "Georgia Bulldogs vs BYU Cougars | 04:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
@@ -3755,7 +3755,7 @@
             "time": "04:00:00",
             "date": "02/01",
             "blv": "Riko",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "rugby"
           },
           "image": {
@@ -3763,78 +3763,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/pwrpl8orcz96_469ed217_20270102.png?v=469ed217",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "gv-8e2f7e5ae1",
-          "name": "Wake Forrest Demon Deacons vs Texas Longhorns | 08:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-8e2f7e5ae1",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-8e2f7e5ae1",
-                  "name": "Wake Forrest Demon Deacons vs Texas Longhorns",
-                  "streams": [
-                    {
-                      "id": "st-8e2f7e5ae1",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-95874e4b09",
-                          "name": "Riko",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798816760_hd/1798816760_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Tứ Kết NCAA: ''The Rose Bowl''",
-            "team_a": "Wake Forrest Demon Deacons",
-            "team_b": "Texas Longhorns",
-            "logo_a": "https://static.flashscore.com/res/image/data/Iq64dog5-2RAKzxEb.png",
-            "logo_b": "https://static.flashscore.com/res/image/data/OUGwuljl-YZdxQ2Jo.png",
-            "time": "08:00:00",
-            "date": "02/01",
-            "blv": "Riko",
-            "is_live": false,
-            "cate_type": "rugby"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/dnp9m6p1p6iw_013d6a35_20270102.png?v=013d6a35",
             "width": 1600,
             "height": 1200
           }
@@ -3907,87 +3835,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/k7nern893ik3_6b0145b6_20270102.png?v=6b0145b6",
-            "width": 1600,
-            "height": 1200
-          }
-        }
-      ]
-    },
-    {
-      "id": "cate_formula1",
-      "name": "🏅 Thể Thao (1 LIVE)",
-      "display": "vertical",
-      "grid_number": 2,
-      "enable_detail": false,
-      "channels": [
-        {
-          "id": "gv-33c34b06e7",
-          "name": "PDC Championship 2027 vs PDC Championship 2027 | 02:15 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-33c34b06e7",
-              "name": "GiovangTV",
-              "contents": [
-                {
-                  "id": "ct-33c34b06e7",
-                  "name": "PDC Championship 2027 vs PDC Championship 2027",
-                  "streams": [
-                    {
-                      "id": "st-33c34b06e7",
-                      "name": "GV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-4589563527",
-                          "name": "Nem",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://pzhgifbkllliv.vcdn.cloud/1798727141_hd/1798727141_hd@720p.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://giovang.store/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "PDC Phi tiêu",
-            "team_a": "PDC Championship 2027",
-            "team_b": "PDC Championship 2027",
-            "logo_a": "",
-            "logo_b": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkc2plHmX94jDQM0df3D0w0Sn8LzzMKgJuQbro_evHtQ&s=10",
-            "time": "02:15:00",
-            "date": "02/01",
-            "blv": "Nem",
-            "is_live": true,
-            "cate_type": "formula1"
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/nguyenfantroang/xembongda/refs/heads/main/thumbs/72d83umxv111_fd781f24_20270102.png?v=fd781f24",
             "width": 1600,
             "height": 1200
           }
